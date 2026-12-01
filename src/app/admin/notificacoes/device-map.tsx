@@ -12,7 +12,8 @@ export default function DeviceMap({devices}:{devices:PushSubscription[]}){
    map=L.map(element.current,{scrollWheelZoom:false}).setView([located[0].location!.latitude,located[0].location!.longitude],located.length===1?8:3);
    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap contributors",maxZoom:18}).addTo(map);
    const bounds=L.latLngBounds([]);
-   located.forEach((device,index)=>{const point=L.latLng(device.location!.latitude,device.location!.longitude);bounds.extend(point);L.circleMarker(point,{radius:8,color:"#b87927",fillColor:"#b87927",fillOpacity:.9,weight:2}).bindPopup(`<b>Aparelho ${index+1}</b><br>Atualizado: ${new Date(device.location!.updatedAt).toLocaleString("pt-BR")}<br>Precisão: ~${device.location!.accuracy} m`).addTo(map!)});
+   const pin=L.divIcon({className:"",html:'<span style="font-size:32px;line-height:32px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))">📍</span>',iconSize:[32,32],iconAnchor:[16,30],popupAnchor:[0,-28]});
+   located.forEach((device,index)=>{const point=L.latLng(device.location!.latitude,device.location!.longitude);bounds.extend(point);L.marker(point,{icon:pin}).bindPopup(`<b>Aparelho ${index+1}</b><br>Atualizado: ${new Date(device.location!.updatedAt).toLocaleString("pt-BR")}<br>Precisão: ~${device.location!.accuracy} m`).addTo(map!)});
    if(located.length>1)map.fitBounds(bounds,{padding:[28,28],maxZoom:12});
   });
   return()=>{map?.remove();};
