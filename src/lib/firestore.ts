@@ -42,7 +42,8 @@ export async function reviewDiscipleshipEnrollment(id:string,status:Extract<Disc
 export async function upsertUserProfile(user:{uid:string;email:string|null;displayName:string|null;photoURL:string|null}){const now=new Date().toISOString();return setDoc(doc(getDb(),"users",user.uid),{email:user.email,displayName:user.displayName,photoURL:user.photoURL,lastLoginAt:now,updatedAt:now},{merge:true});}
 export async function logApplicationEvent(user:{uid:string;email:string|null},action:string){return addDoc(collection(getDb(),"applicationLogs"),{uid:user.uid,email:user.email,action,createdAt:new Date().toISOString()});}
 export type PushReference={translationId?:string;bookPosition:number;chapter:number;verse:number};
-export type PushNotification={id:string;title:string;body:string;reference?:PushReference;createdAt:string;status?:string};
+export type PushTargetArea={latitude:number;longitude:number;radiusKm:number};
+export type PushNotification={id:string;title:string;body:string;reference?:PushReference;targetArea?:PushTargetArea;createdAt:string;status?:string};
 export type DailyMessage={id:string;title:string;body:string;reference?:PushReference;updatedAt?:string};
 export type DeviceLocation={latitude:number;longitude:number;accuracy:number;updatedAt:string};
 export type PushSubscription={id:string;userId:string;updatedAt?:string;device?:string;location?:DeviceLocation};
