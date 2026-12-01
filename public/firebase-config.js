@@ -1,1 +1,1 @@
-self.__FIREBASE_CONFIG__=null;
+self.__FIREBASE_CONFIG__={"apiKey":"AIzaSyBbBV2scrKJDcFPigcVujWCs3Z2s0gGzy4","authDomain":"harpa-palavra.firebaseapp.com","projectId":"harpa-palavra","storageBucket":"harpa-palavra.firebasestorage.app","messagingSenderId":"264623226795","appId":"1:264623226795:web:8f25a0098c18f02441dcee"};
