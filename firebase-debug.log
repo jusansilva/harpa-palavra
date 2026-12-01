@@ -8971,3 +8971,790 @@ To learn about active projects for the CLI, visit https://firebase.google.com/do
 [info] 
 [info] Project Console: https://console.firebase.google.com/project/harpa-palavra/overview
 [info] Hosting URL: https://harpa-palavra.web.app
+[debug] [2026-12-01T03:26:23.993Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T03:26:23.996Z] Command:       /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/node /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/firebase use
+[debug] [2026-12-01T03:26:23.996Z] CLI Version:   15.36.0
+[debug] [2026-12-01T03:26:23.997Z] Platform:      darwin
+[debug] [2026-12-01T03:26:23.997Z] Node Version:  v20.20.0
+[debug] [2026-12-01T03:26:23.997Z] Detected Agent: codex_cli
+[debug] [2026-12-01T03:26:23.997Z] Time:          Tue Dec 01 2026 00:26:23 GMT-0300 (Brasilia Standard Time)
+[debug] [2026-12-01T03:26:23.997Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T03:26:24.145Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T03:26:24.145Z] > authorizing via signed-in user (jusanmagno@gmail.com)
+[error] 
+[error] Error: No active project
+[debug] [2026-12-01T03:26:40.098Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T03:26:40.100Z] Command:       /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/node /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/firebase deploy --project harpa-palavra --only functions,hosting
+[debug] [2026-12-01T03:26:40.100Z] CLI Version:   15.36.0
+[debug] [2026-12-01T03:26:40.101Z] Platform:      darwin
+[debug] [2026-12-01T03:26:40.101Z] Node Version:  v20.20.0
+[debug] [2026-12-01T03:26:40.101Z] Detected Agent: codex_cli
+[debug] [2026-12-01T03:26:40.101Z] Time:          Tue Dec 01 2026 00:26:40 GMT-0300 (Brasilia Standard Time)
+[debug] [2026-12-01T03:26:40.101Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T03:26:41.059Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T03:26:41.059Z] > authorizing via signed-in user (jusanmagno@gmail.com)
+[debug] [2026-12-01T03:26:41.059Z] [iam] checking project harpa-palavra for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-01T03:26:41.061Z] Checked if tokens are valid: false, expires at: 1796091816613
+[debug] [2026-12-01T03:26:41.061Z] Checked if tokens are valid: false, expires at: 1796091816613
+[debug] [2026-12-01T03:26:41.061Z] > refreshing access token with scopes: []
+[debug] [2026-12-01T03:26:41.063Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-01T03:26:41.063Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T03:26:41.299Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-01T03:26:41.299Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-01T03:26:41.314Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions [none]
+[debug] [2026-12-01T03:26:41.315Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions  x-goog-user-project=harpa-palavra
+[debug] [2026-12-01T03:26:41.315Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-01T03:26:42.397Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions 200
+[debug] [2026-12-01T03:26:42.397Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-01T03:26:42.398Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:42.399Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:42.399Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/harpa-palavra/serviceAccounts/harpa-palavra@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2026-12-01T03:26:42.399Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/harpa-palavra/serviceAccounts/harpa-palavra@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2026-12-01T03:26:43.345Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/harpa-palavra/serviceAccounts/harpa-palavra@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2026-12-01T03:26:43.345Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/harpa-palavra/serviceAccounts/harpa-palavra@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2026-12-01T03:26:43.346Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:43.346Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:43.347Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra [none]
+[debug] [2026-12-01T03:26:43.831Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra 200
+[debug] [2026-12-01T03:26:43.831Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra {"projectId":"harpa-palavra","projectNumber":"264623226795","displayName":"harpa-palavra","name":"projects/harpa-palavra","resources":{"hostingSite":"harpa-palavra"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_8f6f697e-7978-478d-86c2-e5e6ea674fd5"}
+[info] 
+[info] === Deploying to 'harpa-palavra'...
+[info] 
+[info] i  deploying functions, hosting 
+[debug] [2026-12-01T03:26:43.835Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:43.835Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:43.835Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra [none]
+[debug] [2026-12-01T03:26:44.056Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra 200
+[debug] [2026-12-01T03:26:44.056Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra {"projectNumber":"264623226795","projectId":"harpa-palavra","lifecycleState":"ACTIVE","name":"harpa-palavra","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-11-09T23:02:12.725Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2026-12-01T03:26:44.059Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:44.059Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:44.059Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra/adminSdkConfig [none]
+[debug] [2026-12-01T03:26:44.415Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra/adminSdkConfig 200
+[debug] [2026-12-01T03:26:44.415Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra/adminSdkConfig {"projectId":"harpa-palavra","storageBucket":"harpa-palavra.firebasestorage.app"}
+[debug] [2026-12-01T03:26:44.416Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:44.416Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:44.416Z] >>> [apiv2][query] GET https://runtimeconfig.googleapis.com/v1beta1/projects/harpa-palavra/configs [none]
+[debug] [2026-12-01T03:26:45.647Z] <<< [apiv2][status] GET https://runtimeconfig.googleapis.com/v1beta1/projects/harpa-palavra/configs 200
+[debug] [2026-12-01T03:26:45.647Z] <<< [apiv2][body] GET https://runtimeconfig.googleapis.com/v1beta1/projects/harpa-palavra/configs {}
+[debug] [2026-12-01T03:26:45.650Z] Validating nodejs source
+[warn] ⚠  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] ⚠  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2026-12-01T03:26:46.141Z] > [functions] package.json contents: {
+  "name": "harpa-palavra-functions",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^5.8.1",
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.0.0"
+  }
+}
+[debug] [2026-12-01T03:26:46.141Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase default to determine what to deploy 
+[debug] [2026-12-01T03:26:46.144Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-01T03:26:46.153Z] Found firebase-functions binary at '/Users/jusanmagno/dev/harpa-palavra/functions/node_modules/.bin/firebase-functions'
+[info] Serving at port 8871
+
+[debug] [2026-12-01T03:26:46.719Z] Got response from /__/functions.yaml {"endpoints":{"sendBroadcast":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"eventTrigger":{"eventType":"google.cloud.firestore.document.v1.created","eventFilters":{"database":"(default)","namespace":"(default)"},"eventFilterPathPatterns":{"document":"pushNotifications/{id}"},"retry":false},"entryPoint":"sendBroadcast"},"sendDailyWord":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"scheduleTrigger":{"schedule":"0 8 * * *","retryConfig":{},"timeZone":"America/Sao_Paulo"},"entryPoint":"sendDailyWord"},"resolveHymnLyrics":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"resolveHymnLyrics"},"narrateBible":{"availableMemoryMb":256,"timeoutSeconds":60,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"narrateBible"}},"specVersion":"v1alpha1","requiredAPIs":[{"api":"cloudscheduler.googleapis.com","reason":"Needed for scheduled functions."}],"extensions":{}}
+[debug] [2026-12-01T03:26:49.753Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:49.753Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:49.754Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/harpa-palavra/locations/-/functions [none]
+[debug] [2026-12-01T03:26:50.897Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/harpa-palavra/locations/-/functions 200
+[debug] [2026-12-01T03:26:50.898Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/harpa-palavra/locations/-/functions {}
+[debug] [2026-12-01T03:26:50.898Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:50.898Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:50.900Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v2/projects/harpa-palavra/locations/-/functions filter=environment%3D%22GEN_2%22
+[debug] [2026-12-01T03:26:52.266Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v2/projects/harpa-palavra/locations/-/functions 200
+[debug] [2026-12-01T03:26:52.266Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v2/projects/harpa-palavra/locations/-/functions {"functions":[{"name":"projects/harpa-palavra/locations/us-central1/functions/sendBroadcast","buildConfig":{"build":"projects/264623226795/locations/us-central1/builds/8a593206-944d-4cfa-965d-a1dd5033552a","runtime":"nodejs22","entryPoint":"sendBroadcast","source":{"storageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"sendBroadcast/function-source.zip","generation":"1794859615593625"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"sendBroadcast/function-source.zip","generation":"1794859615593625"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/harpa-palavra/serviceAccounts/264623226795-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/harpa-palavra/locations/us-central1/services/sendbroadcast","timeoutSeconds":60,"environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"harpa-palavra\",\"storageBucket\":\"harpa-palavra.firebasestorage.app\"}","GCLOUD_PROJECT":"harpa-palavra","EVENTARC_CLOUD_EVENT_SOURCE":"projects/harpa-palavra/locations/us-central1/services/sendBroadcast","FUNCTION_REGION":"us-central1","FUNCTION_SIGNATURE_TYPE":"cloudevent","FUNCTION_TARGET":"sendBroadcast","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://sendbroadcast-v6wsrl3xgq-uc.a.run.app","serviceAccountEmail":"264623226795-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"sendbroadcast-00007-roc","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"eventTrigger":{"trigger":"projects/harpa-palavra/locations/nam5/triggers/sendbroadcast-475136","triggerRegion":"nam5","eventType":"google.cloud.firestore.document.v1.created","eventFilters":[{"attribute":"database","value":"(default)"},{"attribute":"namespace","value":"(default)"},{"attribute":"document","value":"pushNotifications/{id}","operator":"match-path-pattern"}],"pubsubTopic":"projects/harpa-palavra/topics/eventarc-nam5-sendbroadcast-475136-015","serviceAccountEmail":"264623226795-compute@developer.gserviceaccount.com","retryPolicy":"RETRY_POLICY_DO_NOT_RETRY"},"state":"ACTIVE","updateTime":"2026-11-16T20:07:48.237157782Z","labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"0e0a0c42c7199187015b6eadb984155ed5e8ee3c"},"environment":"GEN_2","url":"https://us-central1-harpa-palavra.cloudfunctions.net/sendBroadcast","createTime":"2026-11-12T13:45:46.513367005Z","satisfiesPzi":true},{"name":"projects/harpa-palavra/locations/us-central1/functions/sendDailyWord","buildConfig":{"build":"projects/264623226795/locations/us-central1/builds/8a593206-944d-4cfa-965d-a1dd5033552a","runtime":"nodejs22","entryPoint":"sendDailyWord","source":{"storageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"sendDailyWord/function-source.zip","generation":"1794859669374041"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"sendDailyWord/function-source.zip","generation":"1794859669374041"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/harpa-palavra/serviceAccounts/264623226795-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/harpa-palavra/locations/us-central1/services/senddailyword","timeoutSeconds":60,"environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"harpa-palavra\",\"storageBucket\":\"harpa-palavra.firebasestorage.app\"}","GCLOUD_PROJECT":"harpa-palavra","EVENTARC_CLOUD_EVENT_SOURCE":"projects/harpa-palavra/locations/us-central1/services/sendDailyWord","FUNCTION_TARGET":"sendDailyWord","LOG_EXECUTION_ID":"true","FUNCTION_REGION":"us-central1","FUNCTION_SIGNATURE_TYPE":"http"},"ingressSettings":"ALLOW_ALL","uri":"https://senddailyword-v6wsrl3xgq-uc.a.run.app","serviceAccountEmail":"264623226795-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"senddailyword-00008-hev","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","updateTime":"2026-11-16T20:07:59.554739615Z","labels":{"deployment-tool":"cli-firebase","deployment-scheduled":"true","firebase-functions-hash":"0e0a0c42c7199187015b6eadb984155ed5e8ee3c"},"environment":"GEN_2","url":"https://us-central1-harpa-palavra.cloudfunctions.net/sendDailyWord","createTime":"2026-11-12T13:24:40.543331273Z","satisfiesPzi":true},{"name":"projects/harpa-palavra/locations/us-central1/functions/narrateBible","buildConfig":{"build":"projects/264623226795/locations/us-central1/builds/ea8da21b-2469-4f4b-bc1f-517f0cb3f56a","runtime":"nodejs22","entryPoint":"narrateBible","source":{"storageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"narrateBible/function-source.zip","generation":"1794859614590297"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"narrateBible/function-source.zip","generation":"1794859614590297"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/harpa-palavra/serviceAccounts/264623226795-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/harpa-palavra/locations/us-central1/services/narratebible","timeoutSeconds":60,"environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"harpa-palavra\",\"storageBucket\":\"harpa-palavra.firebasestorage.app\"}","GCLOUD_PROJECT":"harpa-palavra","EVENTARC_CLOUD_EVENT_SOURCE":"projects/harpa-palavra/locations/us-central1/services/narrateBible","FUNCTION_REGION":"us-central1","FUNCTION_TARGET":"narrateBible","LOG_EXECUTION_ID":"true"},"ingressSettings":"ALLOW_ALL","uri":"https://narratebible-v6wsrl3xgq-uc.a.run.app","serviceAccountEmail":"264623226795-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"narratebible-00001-zoz","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","updateTime":"2026-11-16T20:07:43.017902476Z","labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"0e0a0c42c7199187015b6eadb984155ed5e8ee3c"},"environment":"GEN_2","url":"https://us-central1-harpa-palavra.cloudfunctions.net/narrateBible","createTime":"2026-11-16T20:06:54.877982833Z","satisfiesPzi":true},{"name":"projects/harpa-palavra/locations/us-central1/functions/resolveHymnLyrics","buildConfig":{"build":"projects/264623226795/locations/us-central1/builds/8a593206-944d-4cfa-965d-a1dd5033552a","runtime":"nodejs22","entryPoint":"resolveHymnLyrics","source":{"storageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"resolveHymnLyrics/function-source.zip","generation":"1794859669652722"}},"environmentVariables":{"GOOGLE_NODE_RUN_SCRIPTS":""},"dockerRepository":"projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts","sourceProvenance":{"resolvedStorageSource":{"bucket":"gcf-v2-sources-264623226795-us-central1","object":"resolveHymnLyrics/function-source.zip","generation":"1794859669652722"}},"dockerRegistry":"ARTIFACT_REGISTRY","serviceAccount":"projects/harpa-palavra/serviceAccounts/264623226795-compute@developer.gserviceaccount.com","automaticUpdatePolicy":{}},"serviceConfig":{"service":"projects/harpa-palavra/locations/us-central1/services/resolvehymnlyrics","timeoutSeconds":60,"environmentVariables":{"FIREBASE_CONFIG":"{\"projectId\":\"harpa-palavra\",\"storageBucket\":\"harpa-palavra.firebasestorage.app\"}","GCLOUD_PROJECT":"harpa-palavra","EVENTARC_CLOUD_EVENT_SOURCE":"projects/harpa-palavra/locations/us-central1/services/resolveHymnLyrics","FUNCTION_REGION":"us-central1","FUNCTION_TARGET":"resolveHymnLyrics","LOG_EXECUTION_ID":"true","FUNCTION_SIGNATURE_TYPE":"http"},"ingressSettings":"ALLOW_ALL","uri":"https://resolvehymnlyrics-v6wsrl3xgq-uc.a.run.app","serviceAccountEmail":"264623226795-compute@developer.gserviceaccount.com","availableMemory":"256Mi","allTrafficOnLatestRevision":true,"revision":"resolvehymnlyrics-00005-doj","maxInstanceRequestConcurrency":80,"availableCpu":"1"},"state":"ACTIVE","updateTime":"2026-11-16T20:08:00.085940369Z","labels":{"deployment-tool":"cli-firebase","firebase-functions-hash":"0e0a0c42c7199187015b6eadb984155ed5e8ee3c"},"environment":"GEN_2","url":"https://us-central1-harpa-palavra.cloudfunctions.net/resolveHymnLyrics","createTime":"2026-11-13T01:33:52.261682155Z","satisfiesPzi":true}]}
+[info] i  extensions: ensuring required API firebaseextensions.googleapis.com is enabled... 
+[debug] [2026-12-01T03:26:52.270Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T03:26:52.271Z] > authorizing via signed-in user (jusanmagno@gmail.com)
+[debug] [2026-12-01T03:26:52.271Z] [iam] checking project harpa-palavra for permissions ["firebase.projects.get","firebaseextensions.instances.list"]
+[debug] [2026-12-01T03:26:52.271Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:52.271Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:52.271Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions [none]
+[debug] [2026-12-01T03:26:52.271Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions  x-goog-user-project=harpa-palavra
+[debug] [2026-12-01T03:26:52.271Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2026-12-01T03:26:53.160Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions 200
+[debug] [2026-12-01T03:26:53.160Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["firebase.projects.get","firebaseextensions.instances.list"]}
+[debug] [2026-12-01T03:26:53.160Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:53.160Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:53.161Z] >>> [apiv2][query] GET https://firebaseextensions.googleapis.com/v1beta/projects/harpa-palavra/instances pageSize=100&pageToken=
+[debug] [2026-12-01T03:26:54.372Z] <<< [apiv2][status] GET https://firebaseextensions.googleapis.com/v1beta/projects/harpa-palavra/instances 200
+[debug] [2026-12-01T03:26:54.373Z] <<< [apiv2][body] GET https://firebaseextensions.googleapis.com/v1beta/projects/harpa-palavra/instances {}
+[debug] [2026-12-01T03:26:54.373Z] Attempting to merge .env secret bindings {} into declared secrets...)}
+[debug] [2026-12-01T03:26:54.373Z] sendBroadcast declared secrets: undefined
+[debug] [2026-12-01T03:26:54.373Z] sendDailyWord declared secrets: undefined
+[debug] [2026-12-01T03:26:54.373Z] resolveHymnLyrics declared secrets: undefined
+[debug] [2026-12-01T03:26:54.373Z] narrateBible declared secrets: undefined
+[info] i  functions: preparing functions directory for uploading... 
+[info] i  functions: packaged /Users/jusanmagno/dev/harpa-palavra/functions (33.18 KB) for uploading 
+[debug] [2026-12-01T03:26:54.395Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:54.395Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:54.395Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) [none]
+[debug] [2026-12-01T03:26:55.446Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) 200
+[debug] [2026-12-01T03:26:55.446Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) {"name":"projects/harpa-palavra/databases/(default)","uid":"a5976619-41ce-4c24-bf92-ef51f504561a","createTime":"2026-11-09T23:40:56.779160Z","updateTime":"2026-11-09T23:40:56.779160Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-01T02:26:55.403466Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"II+HjsmhsZgDMPzDsYvBn5gD"}
+[info] i  functions: ensuring required API cloudscheduler.googleapis.com is enabled... 
+[info] i  functions: ensuring required API run.googleapis.com is enabled... 
+[info] i  functions: ensuring required API eventarc.googleapis.com is enabled... 
+[info] i  functions: ensuring required API pubsub.googleapis.com is enabled... 
+[info] i  functions: ensuring required API storage.googleapis.com is enabled... 
+[info] i  functions: generating the service identity for pubsub.googleapis.com... 
+[debug] [2026-12-01T03:26:55.449Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:55.450Z] Checked if tokens are valid: true, expires at: 1796099200299
+[info] i  functions: generating the service identity for eventarc.googleapis.com... 
+[debug] [2026-12-01T03:26:55.450Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:55.450Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:55.450Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/pubsub.googleapis.com:generateServiceIdentity [none]
+[debug] [2026-12-01T03:26:55.450Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/pubsub.googleapis.com:generateServiceIdentity  x-goog-user-project=264623226795
+[debug] [2026-12-01T03:26:55.450Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/pubsub.googleapis.com:generateServiceIdentity {}
+[debug] [2026-12-01T03:26:55.451Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/eventarc.googleapis.com:generateServiceIdentity [none]
+[debug] [2026-12-01T03:26:55.451Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/eventarc.googleapis.com:generateServiceIdentity  x-goog-user-project=264623226795
+[debug] [2026-12-01T03:26:55.452Z] >>> [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/eventarc.googleapis.com:generateServiceIdentity {}
+[debug] [2026-12-01T03:26:56.737Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/eventarc.googleapis.com:generateServiceIdentity 200
+[debug] [2026-12-01T03:26:56.737Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/eventarc.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-264623226795@gcp-sa-eventarc.iam.gserviceaccount.com","uniqueId":"117117738427222881383"}}
+[debug] [2026-12-01T03:26:56.738Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/pubsub.googleapis.com:generateServiceIdentity 200
+[debug] [2026-12-01T03:26:56.740Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1beta1/projects/264623226795/services/pubsub.googleapis.com:generateServiceIdentity {"name":"operations/finished.DONE_OPERATION","done":true,"response":{"@type":"type.googleapis.com/google.api.serviceusage.v1beta1.ServiceIdentity","email":"service-264623226795@gcp-sa-pubsub.iam.gserviceaccount.com","uniqueId":"114228679035563823993"}}
+[debug] [2026-12-01T03:26:56.744Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:56.744Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:56.745Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra [none]
+[debug] [2026-12-01T03:26:57.963Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra 200
+[debug] [2026-12-01T03:26:57.963Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra {"name":"projects/harpa-palavra/sites/harpa-palavra","defaultUrl":"https://harpa-palavra.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-12-01T03:26:57.967Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:57.967Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:57.968Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions [none]
+[debug] [2026-12-01T03:26:57.969Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-01T03:26:58.541Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions 200
+[debug] [2026-12-01T03:26:58.541Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions {"name":"projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-01T03:26:58.543Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:58.543Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:26:58.543Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/harpa-palavra/billingInfo [none]
+[debug] [2026-12-01T03:26:58.543Z] >>> [apiv2][(partial)header] GET https://cloudbilling.googleapis.com/v1/projects/harpa-palavra/billingInfo  x-goog-user-project=harpa-palavra
+[debug] [2026-12-01T03:27:00.058Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/harpa-palavra/billingInfo 200
+[debug] [2026-12-01T03:27:00.059Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/harpa-palavra/billingInfo {"name":"projects/harpa-palavra/billingInfo","projectId":"harpa-palavra","billingAccountName":"billingAccounts/014B9E-698924-A74ECF","billingEnabled":true}
+[info] i  hosting[harpa-palavra]: beginning deploy... 
+[info] i  hosting[harpa-palavra]: found 69 files in out 
+[debug] [2026-12-01T03:27:00.088Z] [hosting] uploading with 200 concurrency
+[debug] [2026-12-01T03:27:00.225Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.225Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.228Z] [hosting] hash cache [b3V0] stored for 69 files
+[debug] [2026-12-01T03:27:00.228Z] [hosting][hash queue][FINAL] {"max":133,"min":11,"avg":20.10144927536232,"active":0,"complete":69,"success":69,"errored":0,"retried":0,"total":69,"elapsed":139}
+[debug] [2026-12-01T03:27:00.229Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4:populateFiles [none]
+[debug] [2026-12-01T03:27:00.230Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4:populateFiles {"files":{"/sw-version.js":"141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d","/manifest.webmanifest":"f90b0e0d9a9c61cd6aeb46f53dd62e83c00c583fcb71518ab0ff93993bb9f4c9","/sw.js":"e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c","/index.txt":"151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47","/firebase-config.js":"385f599352723e22e8e6929716690e24e47459f3deb716b4682211506d383308","/instalar.txt":"feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5","/instalar.html":"701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb","/hinos.txt":"bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce","/index.html":"5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3","/estudo.txt":"3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652","/entrar.txt":"a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d","/hinos.html":"f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8","/estudo.html":"e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84","/discipulado.txt":"346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12","/discipulado.html":"b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1","/entrar.html":"4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb","/anotacoes.html":"0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718","/anotacoes.txt":"708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd","/biblia.txt":"40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87","/admin.txt":"26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262","/import-examples/biblia-livre-3-versiculos.json":"45757efcccdeec58af4f2aec1b0f7955d10168fe4fed0c1c4f5665969d455dd8","/biblia.html":"2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254","/admin.html":"764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad","/404.html":"7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2","/import-examples/biblia-livre-traducao.json":"8e297e5d7ce00e153ced3fd3fa64c5adb53681555ae1a78a73813adecfeb0c7a","/admin/notificacoes.txt":"77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234","/admin/discipulado.txt":"0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c","/_next/static/chunks/webpack-01bd44fe4e73cd21.js":"96e991067c242913b91ad7d7b10364c4663de44f471e4668c01218e66238f433","/admin/notificacoes.html":"4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06","/_next/static/chunks/main-app-e95fe1c6ffe61cf9.js":"8706e0b26b2ab46743a28720d3c433057a80ba34662502119ad8cb11173f4633","/admin/discipulado.html":"b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a","/_next/static/css/1b7578eedb9f1b56.css":"38efdcbaf970a7b5329c5576e83d999652ad510ece2f72b1f894436802a38f3f","/_next/static/chunks/931.04c5f556ca710c7c.js":"e33d78fed27daebd78802965e115d5a44861e35e400b85de5b8df64d43653c60","/_next/static/chunks/285-65983e18be8aea57.js":"7122f089499ee221ba3b23840fdf1f742a98004921556286596403976cb48825","/_next/static/chunks/2f0b94e8-27f56597b587d651.js":"157888397d623597517b099a6899c2e5a326eac074795ebb27c3a3000f7904eb","/_next/static/chunks/241-47a6506efec7a3b6.js":"8bb4bd3d1145624d2035b4bb33e48c2ab24970a8c993cdfe73f53c42cb85748a","/_next/static/chunks/bc98253f.44cacffe043e4df8.js":"c1eb05d75565340b644108fde124b8f973a676620f0130ad026b449e3e945094","/_next/static/chunks/ae6eea6a-b330044b43b19031.js":"f5c33f72177a4075e7b1eae4e7fb596b12c3dcd175f31029204e6fc35b8aa406","/_next/static/chunks/polyfills-42372ed130431b0a.js":"67dee1c02c6a6700d63b5c1898cf2df618101a68a395db469192763d24925a23","/_next/static/chunks/pages/_error-cb2a52f75f2162e2.js":"c795dab089f7754c12ef30c4bff9a93b1610fdd84f6611b30c2427c4310fc597","/_next/static/chunks/pages/_app-7d307437aca18ad4.js":"69019bfa0c93292c3ebabbec29f7f157eebbecc2fec618d51b28c093afd0a098","/_next/static/chunks/app/page-2ff3fc7b7c61f3cc.js":"3498bd4d372f62ee116a15eae4242a476d8bad7c114b78848ab0a882f1211dd9","/_next/static/chunks/app/layout-17a36c232b6193e1.js":"45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849","/_next/static/chunks/app/instalar/page-3d08c447a4cbc82f.js":"67bf323441f674f73443c05ecf6def58192de4c679dc8d6323b9c80d48b6c820","/_next/static/chunks/app/estudo/page-713afe90bce54e31.js":"ab55ea310f07b4abf7dcdc20601f2de388ba251284e22083493cfa908e494507","/_next/static/chunks/app/hinos/page-78b7da71739a3803.js":"384db0fba3629e2d8e31f3b23b0da4da5f6ee47417d60cc036775e3d344e77c1","/_next/static/chunks/app/entrar/page-88f46887797547af.js":"10cbbb3adc3a02ffca1a351dac0433b1152be08001af3580ac67d2042f39896b","/_next/static/chunks/app/discipulado/page-15f14263d89f506f.js":"3b4a7b298a954e196aeb6ef0231fa0beb22b41a55c7297815d8e3bd0c2b8f290","/_next/static/chunks/app/anotacoes/page-d830f3ee4382850f.js":"a88fba64938ed8c0aaf72f167e62e2469257a7ab6b9d630f1ba0fef6a0cd4b9d","/_next/static/chunks/app/biblia/page-65c585dbb3dd5c6f.js":"b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7","/_next/static/chunks/app/admin/page-ec5bf25027213726.js":"7d80e5b5635f40c3a519074454e7baae1d2f654459b3511c727a4d0ed6a6f904","/_next/static/chunks/app/admin/discipulado/page-d3416a7c09692010.js":"03edcd9f72dd648e04d7dac8cb6e4a462470ae3728eb5329a8433e018330d252","/_next/static/ZjxzPaHM_6NxaShoJL29G/_ssgManifest.js":"02dbc1aeab6ef0a6ff2ff9a1643158cf9bb38929945eaa343a3627dee9ba6778","/_next/static/chunks/app/admin/notificacoes/page-a4cc73de48218b74.js":"f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227","/_next/static/ZjxzPaHM_6NxaShoJL29G/_buildManifest.js":"80fd8242f84344340c9f62b4609b59c167dc1882a2dc9682c1b78840c6ce1f42","/_next/static/chunks/main-2ee3df819357997f.js":"b6897e22714a28a4f0e91b9bdcdf1bdd93ab929e9f656293c627a2bccea9add7","/_next/static/chunks/app/_not-found/page-079ff5abf16b04fa.js":"c018af6f86e043d2e95c120619cd0406bef95d5aa4481a669084939aff89db1f","/_next/static/chunks/222-1d40aa0cb73e9e6c.js":"9cb70287a68ded9c45e30239eed57d891f0f5051695886b0953ed099d99cd903","/_next/static/chunks/199.c841426aad5a5fba.js":"4c15495deea7b6d358d40427387f97f2ca8431274cfd5ebaba5f5326af9db80a","/_next/static/chunks/255-15b9cc804e0d9c7d.js":"a4a8397a645592256c07ff75f2cc0d2eca9b606a834ad2566b2b94e5d3638e06","/_next/static/chunks/4bd1b696-c023c6e3521b1417.js":"df36eebef505f2540041fc65bb8d4c6f3e55585b44a95eb2d17257e51437b2ff","/_next/static/chunks/ad2866b8.3a53275943d3b1db.js":"f56ce7af33c7425a4a6c2c7576df4fd137939db2658157feee59fc71ff9774c4","/_next/static/chunks/framework-28b60818f5cffd83.js":"eb58630e55e9311dbb6bad11d8a5cd264d160b16ffe2265cc1c178956f696fc4","/_next/static/chunks/bc9e92e6-1d376c55511f8166.js":"896a14abe832ad2b9f88df1571ef09669ad1ab6d42c37e0fa2790a806eff2fd6","/_next/static/chunks/164f4fb6-ada71b741e979659.js":"77ac424b1d8b595d6dcc6805bd224e2af1f1ee2e307781d51db1109136a90379","/images/install/ios-pwa-install.png":"ef72066e888602ec2bd0fe3c8d6fd63aada1110363df10f4893fe62239097c1a","/images/harpa-palavra-app-icon.png":"0cad76e940bee1a685515275eee6fae5f4f6463bd856c02fe24866ee08052fde","/images/install/android-pwa-install.png":"378df1680520dafc79db05f4329d58fb6405c46ca9182274d30a4be46ce84910","/images/biblia-livre-cover.png":"edee993ff6cab89434cb476c8f93fcd6d7ed0255893a22918262073e375e5a33"}}
+[debug] [2026-12-01T03:27:00.621Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4:populateFiles 200
+[debug] [2026-12-01T03:27:00.622Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4:populateFiles {"uploadRequiredHashes":["346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12","4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06","26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262","b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1","0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718","45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849","708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd","b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7","0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c","a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d","40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87","b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a","141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d","e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84","f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8","764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad","5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3","bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce","f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227","2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254","77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234","4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb","e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c","3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652","feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5","151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47","701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb","7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files"}
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.623Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.624Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.625Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.626Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.627Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.628Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.628Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.629Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.629Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.629Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.630Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.631Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.632Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.632Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:00.632Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12 [none]
+[debug] [2026-12-01T03:27:00.632Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12 [stream]
+[debug] [2026-12-01T03:27:00.635Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06 [none]
+[debug] [2026-12-01T03:27:00.635Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06 [stream]
+[debug] [2026-12-01T03:27:00.636Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262 [none]
+[debug] [2026-12-01T03:27:00.636Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262 [stream]
+[debug] [2026-12-01T03:27:00.636Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1 [none]
+[debug] [2026-12-01T03:27:00.636Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1 [stream]
+[debug] [2026-12-01T03:27:00.637Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718 [none]
+[debug] [2026-12-01T03:27:00.637Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718 [stream]
+[debug] [2026-12-01T03:27:00.638Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849 [none]
+[debug] [2026-12-01T03:27:00.638Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849 [stream]
+[debug] [2026-12-01T03:27:00.639Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd [none]
+[debug] [2026-12-01T03:27:00.639Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd [stream]
+[debug] [2026-12-01T03:27:00.640Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7 [none]
+[debug] [2026-12-01T03:27:00.640Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7 [stream]
+[debug] [2026-12-01T03:27:00.640Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c [none]
+[debug] [2026-12-01T03:27:00.640Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c [stream]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d [none]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d [stream]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87 [none]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87 [stream]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a [none]
+[debug] [2026-12-01T03:27:00.641Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a [stream]
+[debug] [2026-12-01T03:27:00.642Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d [none]
+[debug] [2026-12-01T03:27:00.642Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d [stream]
+[debug] [2026-12-01T03:27:00.642Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84 [none]
+[debug] [2026-12-01T03:27:00.642Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84 [stream]
+[debug] [2026-12-01T03:27:00.643Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8 [none]
+[debug] [2026-12-01T03:27:00.643Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8 [stream]
+[debug] [2026-12-01T03:27:00.643Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad [none]
+[debug] [2026-12-01T03:27:00.643Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad [stream]
+[debug] [2026-12-01T03:27:00.644Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3 [none]
+[debug] [2026-12-01T03:27:00.644Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3 [stream]
+[debug] [2026-12-01T03:27:00.644Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce [none]
+[debug] [2026-12-01T03:27:00.644Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce [stream]
+[debug] [2026-12-01T03:27:00.645Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227 [none]
+[debug] [2026-12-01T03:27:00.645Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227 [stream]
+[debug] [2026-12-01T03:27:00.646Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254 [none]
+[debug] [2026-12-01T03:27:00.647Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254 [stream]
+[debug] [2026-12-01T03:27:00.671Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234 [none]
+[debug] [2026-12-01T03:27:00.671Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234 [stream]
+[debug] [2026-12-01T03:27:00.671Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb [none]
+[debug] [2026-12-01T03:27:00.677Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb [stream]
+[debug] [2026-12-01T03:27:00.677Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c [none]
+[debug] [2026-12-01T03:27:00.678Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c [stream]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652 [none]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652 [stream]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5 [none]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5 [stream]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47 [none]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47 [stream]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb [none]
+[debug] [2026-12-01T03:27:00.679Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb [stream]
+[debug] [2026-12-01T03:27:00.680Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2 [none]
+[debug] [2026-12-01T03:27:00.680Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2 [stream]
+[debug] [2026-12-01T03:27:00.696Z] [hosting][populate queue][FINAL] {"max":408,"min":408,"avg":408,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":472}
+[debug] [2026-12-01T03:27:00.696Z] [hosting] uploads queued: 28
+[debug] [2026-12-01T03:27:01.951Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262 200
+[debug] [2026-12-01T03:27:01.951Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/26cf65dbc869b5a7b2526258e8c301f1fc32d374f207dd01e5b28b6f6cf1e262 [stream]
+[debug] [2026-12-01T03:27:01.987Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254 200
+[debug] [2026-12-01T03:27:01.987Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/2a4768fb93ea2fc918a0257e101621a92f356048eadd0b18f72a75fcb2d6b254 [stream]
+[debug] [2026-12-01T03:27:02.004Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb 200
+[debug] [2026-12-01T03:27:02.004Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/701bee18e13a385e0683ab575b91279dea9c26f8c7f1c0949037beec44ef35bb [stream]
+[debug] [2026-12-01T03:27:02.022Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234 200
+[debug] [2026-12-01T03:27:02.022Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/77ae383f83a2f7e4d8735f75e63c49da6c55c6576827a0bffbfa35f5421bf234 [stream]
+[debug] [2026-12-01T03:27:02.023Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652 200
+[debug] [2026-12-01T03:27:02.023Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/3ac84f272cf6a41df42d9ef2be91ca197ff0da6e6c27647c6f99943239f08652 [stream]
+[debug] [2026-12-01T03:27:02.023Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06 200
+[debug] [2026-12-01T03:27:02.023Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4e524330ea086b4b9ff47e1015896da95f136352d4f208b0f613167d2361fb06 [stream]
+[debug] [2026-12-01T03:27:02.035Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d 200
+[debug] [2026-12-01T03:27:02.035Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/141e0b9a6258face9fd31daf649155fc42d964fdae6188a0e78ba1383460e30d [stream]
+[debug] [2026-12-01T03:27:02.035Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb 200
+[debug] [2026-12-01T03:27:02.036Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/4f952e0063baf79c42d4521d550c34488613404d5ad9586bb3cdf077a89485eb [stream]
+[debug] [2026-12-01T03:27:02.036Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2 200
+[debug] [2026-12-01T03:27:02.036Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/7101a0ca64ba3f52d455edcd9c3f8bf67a0613fc114050441af3ff9767e6fed2 [stream]
+[debug] [2026-12-01T03:27:02.046Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849 200
+[debug] [2026-12-01T03:27:02.046Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/45c8bde8a41d78f5c8222b945b157abe393d254dc227c20453718026ffaa4849 [stream]
+[debug] [2026-12-01T03:27:02.046Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12 200
+[debug] [2026-12-01T03:27:02.046Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/346b7fa368276f294d0234cf1200c2f97d9fec13dc395040da10c71c79fc5d12 [stream]
+[debug] [2026-12-01T03:27:02.053Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7 200
+[debug] [2026-12-01T03:27:02.053Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7 [stream]
+[debug] [2026-12-01T03:27:02.053Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5 200
+[debug] [2026-12-01T03:27:02.053Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/feeca2c4013e3ead3fd59149ee9dc4d119a22779386671401ea6cf5fa289f1b5 [stream]
+[debug] [2026-12-01T03:27:02.054Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47 200
+[debug] [2026-12-01T03:27:02.054Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/151a7f3149cbf30dfbf78376fe8590b3033e54ea54f29d23c0a3ad68a4f0ac47 [stream]
+[debug] [2026-12-01T03:27:02.057Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1 200
+[debug] [2026-12-01T03:27:02.057Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b8fd5861fdcb07bc3ed0c682c3fed7cb58ec67ddcc6f9735442d0ec803185be1 [stream]
+[debug] [2026-12-01T03:27:02.059Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3 200
+[debug] [2026-12-01T03:27:02.060Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/5a511a4b086217d8a3d295c49683a8411091bd6f23f25ce0c4b1aa97e553e3d3 [stream]
+[debug] [2026-12-01T03:27:02.067Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd 200
+[debug] [2026-12-01T03:27:02.067Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/708d6b63f7e1167d678b3bd1c2b3607eb72f848214c08dba276a18c5969109cd [stream]
+[debug] [2026-12-01T03:27:02.070Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce 200
+[debug] [2026-12-01T03:27:02.070Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/bb1deb05242584ae79dc12d130081828747dc0765552fae0810dd9aa46f873ce [stream]
+[debug] [2026-12-01T03:27:02.077Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c 200
+[debug] [2026-12-01T03:27:02.077Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a83efe5071b458a176bd746f2293f1cd28f40976cb2e161f023533f57dba09c [stream]
+[info] i  hosting: uploading new files [19/28] (67%) 
+[debug] [2026-12-01T03:27:02.114Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227 200
+[debug] [2026-12-01T03:27:02.114Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f5f0a7dd0894ff879b16a430b01d1403b42cbcdd22083fe4f8d95b1fcd123227 [stream]
+[debug] [2026-12-01T03:27:02.155Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8 200
+[debug] [2026-12-01T03:27:02.156Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/f97e89740e78b2d2ce1505026fd1b71b64d35eaa671f6d19fd702b0970f879c8 [stream]
+[debug] [2026-12-01T03:27:02.156Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c 200
+[debug] [2026-12-01T03:27:02.156Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e0dec19db186628ba0f02c27f8b671fdf17d35565b395c2827ca617e194f029c [stream]
+[debug] [2026-12-01T03:27:02.160Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d 200
+[debug] [2026-12-01T03:27:02.160Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/a1cd9f90a06cf8ea92984f875743496f3f7870882f8f5a9a333df94a30f2fb7d [stream]
+[debug] [2026-12-01T03:27:02.172Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87 200
+[debug] [2026-12-01T03:27:02.172Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/40957a1a0a9be16ba821ba231c33d6a4b38074ae19142fefe5b29555d6791e87 [stream]
+[debug] [2026-12-01T03:27:02.179Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718 200
+[debug] [2026-12-01T03:27:02.179Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/0a9c08768358f8206dc8834a7f2a2e1441f832229cdcf9eac131baa9bfb73718 [stream]
+[debug] [2026-12-01T03:27:02.201Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad 200
+[debug] [2026-12-01T03:27:02.201Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/764ef43e0408b52f50d25fdbeca84cb879ba0b58051175cb51424d2865555dad [stream]
+[debug] [2026-12-01T03:27:02.300Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84 200
+[debug] [2026-12-01T03:27:02.301Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/e6ba9d94899cb1cb0a9b0a029f3ff0f64790b012b5344cd8307e99e81fba7b84 [stream]
+[debug] [2026-12-01T03:27:02.303Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a 200
+[debug] [2026-12-01T03:27:02.303Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/7b36d7fffce7cbe4/files/b881bdbc4fea5ec21f8b21f5ec5a413aa8d9dd21c799143e26e3e82307176f8a [stream]
+[debug] [2026-12-01T03:27:02.303Z] [hosting][upload queue][FINAL] {"max":1678,"min":1328,"avg":1461.107142857143,"active":0,"complete":28,"success":28,"errored":0,"retried":0,"total":28,"elapsed":1681}
+[info] i  hosting: upload complete 
+[info] ✔  hosting[harpa-palavra]: file upload complete 
+[debug] [2026-12-01T03:27:02.304Z] [hosting] deploy completed after 2241ms
+[info] i  functions: Skipping the deploy of unchanged functions. 
+[info] ✔  functions[sendBroadcast(us-central1)] Skipped (No changes detected) 
+[info] ✔  functions[sendDailyWord(us-central1)] Skipped (No changes detected) 
+[info] ✔  functions[resolveHymnLyrics(us-central1)] Skipped (No changes detected) 
+[info] ✔  functions[narrateBible(us-central1)] Skipped (No changes detected) 
+[debug] [2026-12-01T03:27:02.309Z] Total Function Deployment time: 0
+[debug] [2026-12-01T03:27:02.309Z] 0 Functions Deployed
+[debug] [2026-12-01T03:27:02.309Z] 0 Functions Errored
+[debug] [2026-12-01T03:27:02.309Z] 0 Function Deployments Aborted
+[debug] [2026-12-01T03:27:02.309Z] Average Function Deployment time: NaN
+[debug] [2026-12-01T03:27:02.488Z] Not printing URL for HTTPS function. Typically this means it didn't match a filter or we failed deployment
+[debug] [2026-12-01T03:27:02.488Z] Not printing URL for HTTPS function. Typically this means it didn't match a filter or we failed deployment
+[debug] [2026-12-01T03:27:02.489Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:02.489Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:02.489Z] >>> [apiv2][query] GET https://artifactregistry.googleapis.com/v1/projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts [none]
+[debug] [2026-12-01T03:27:03.704Z] <<< [apiv2][status] GET https://artifactregistry.googleapis.com/v1/projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts 200
+[debug] [2026-12-01T03:27:03.704Z] <<< [apiv2][body] GET https://artifactregistry.googleapis.com/v1/projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts {"name":"projects/harpa-palavra/locations/us-central1/repositories/gcf-artifacts","format":"DOCKER","description":"This repository is created and used by Cloud Functions for storing function docker images.","labels":{"goog-managed-by":"cloudfunctions"},"createTime":"2026-11-12T13:24:49.759182Z","updateTime":"2026-11-17T23:14:42.508582Z","mode":"STANDARD_REPOSITORY","cleanupPolicies":{"firebase-functions-cleanup":{"id":"firebase-functions-cleanup","action":"DELETE","condition":{"tagState":"ANY","olderThan":"86400s"}}},"vulnerabilityScanningConfig":{"lastEnableTime":"2026-11-12T13:24:40.772522368Z","enablementState":"SCANNING_DISABLED","enablementStateReason":"API containerscanning.googleapis.com is not enabled."},"satisfiesPzi":true,"registryUri":"us-central1-docker.pkg.dev/harpa-palavra/gcf-artifacts"}
+[debug] [2026-12-01T03:27:03.706Z] [
+  {
+    "config": {
+      "public": "out",
+      "cleanUrls": true,
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            }
+          ]
+        }
+      ],
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "site": "harpa-palavra"
+    },
+    "version": "projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4"
+  }
+]
+[info] i  hosting[harpa-palavra]: finalizing version... 
+[debug] [2026-12-01T03:27:03.710Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:03.710Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:03.710Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4 updateMask=status%2Cconfig
+[debug] [2026-12-01T03:27:03.710Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4 {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}],"headers":[{"glob":"**","headers":{"Cache-Control":"no-cache, no-store, must-revalidate"}}],"cleanUrls":true}}
+[debug] [2026-12-01T03:27:04.019Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4 200
+[debug] [2026-12-01T03:27:04.020Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4 {"name":"projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:26:58.233486Z","createUser":{"email":"jusanmagno@gmail.com"},"finalizeTime":"2026-12-01T03:27:03.964939Z","finalizeUser":{"email":"jusanmagno@gmail.com"}}
+[debug] [2026-12-01T03:27:04.020Z] [hosting] finalized version for harpa-palavra:[object Object]
+[info] ✔  hosting[harpa-palavra]: version finalized 
+[info] i  hosting[harpa-palavra]: releasing new version... 
+[debug] [2026-12-01T03:27:04.020Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:04.020Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:27:04.020Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases versionName=projects%2Fharpa-palavra%2Fsites%2Fharpa-palavra%2Fversions%2F7b36d7fffce7cbe4
+[debug] [2026-12-01T03:27:04.020Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases {}
+[debug] [2026-12-01T03:27:04.408Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases 200
+[debug] [2026-12-01T03:27:04.408Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases {"name":"projects/harpa-palavra/sites/harpa-palavra/channels/live/releases/1796095623760000","version":{"name":"projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:26:58.233486Z","createUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"},"finalizeTime":"2026-12-01T03:27:03.964939Z","finalizeUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}},"type":"DEPLOY","releaseTime":"2026-12-01T03:27:03.760Z","releaseUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}}
+[debug] [2026-12-01T03:27:04.408Z] [hosting] release: {"name":"projects/harpa-palavra/sites/harpa-palavra/channels/live/releases/1796095623760000","version":{"name":"projects/harpa-palavra/sites/harpa-palavra/versions/7b36d7fffce7cbe4","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:26:58.233486Z","createUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"},"finalizeTime":"2026-12-01T03:27:03.964939Z","finalizeUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}},"type":"DEPLOY","releaseTime":"2026-12-01T03:27:03.760Z","releaseUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}}
+[info] ✔  hosting[harpa-palavra]: release complete 
+[info] 
+[info] ✔  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/harpa-palavra/overview
+[info] Hosting URL: https://harpa-palavra.web.app
+[debug] [2026-12-01T03:34:51.498Z] ----------------------------------------------------------------------
+[debug] [2026-12-01T03:34:51.500Z] Command:       /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/node /Users/jusanmagno/.nvm/versions/node/v20.20.0/bin/firebase deploy --project harpa-palavra --only hosting,firestore:rules
+[debug] [2026-12-01T03:34:51.500Z] CLI Version:   15.36.0
+[debug] [2026-12-01T03:34:51.500Z] Platform:      darwin
+[debug] [2026-12-01T03:34:51.500Z] Node Version:  v20.20.0
+[debug] [2026-12-01T03:34:51.501Z] Detected Agent: codex_cli
+[debug] [2026-12-01T03:34:51.501Z] Time:          Tue Dec 01 2026 00:34:51 GMT-0300 (Brasilia Standard Time)
+[debug] [2026-12-01T03:34:51.501Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-01T03:34:52.339Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-01T03:34:52.340Z] > authorizing via signed-in user (jusanmagno@gmail.com)
+[debug] [2026-12-01T03:34:52.340Z] [iam] checking project harpa-palavra for permissions ["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-01T03:34:52.341Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:52.342Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:52.342Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions [none]
+[debug] [2026-12-01T03:34:52.342Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions  x-goog-user-project=harpa-palavra
+[debug] [2026-12-01T03:34:52.343Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-01T03:34:53.402Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions 200
+[debug] [2026-12-01T03:34:53.403Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/harpa-palavra:testIamPermissions {"permissions":["datastore.indexes.create","datastore.indexes.delete","datastore.indexes.list","datastore.indexes.update","firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-01T03:34:53.405Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:53.405Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:53.405Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra [none]
+[debug] [2026-12-01T03:34:53.864Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra 200
+[debug] [2026-12-01T03:34:53.864Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/harpa-palavra {"projectId":"harpa-palavra","projectNumber":"264623226795","displayName":"harpa-palavra","name":"projects/harpa-palavra","resources":{"hostingSite":"harpa-palavra"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_8f6f697e-7978-478d-86c2-e5e6ea674fd5"}
+[info] 
+[info] === Deploying to 'harpa-palavra'...
+[info] 
+[info] i  deploying firestore, hosting 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2026-12-01T03:34:53.870Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:53.870Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:53.870Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) [none]
+[debug] [2026-12-01T03:34:55.033Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) 200
+[debug] [2026-12-01T03:34:55.034Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/harpa-palavra/databases/(default) {"name":"projects/harpa-palavra/databases/(default)","uid":"a5976619-41ce-4c24-bf92-ef51f504561a","createTime":"2026-11-09T23:40:56.779160Z","updateTime":"2026-11-09T23:40:56.779160Z","locationId":"nam5","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2026-12-01T02:34:54.956035Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"s","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IPPO462jsZgDMPzDsYvBn5gD"}
+[info] i  firestore: reading indexes from firestore.indexes.json... 
+[info] i  cloud.firestore: checking firestore.rules for compilation errors... 
+[debug] [2026-12-01T03:34:55.038Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:55.038Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:55.038Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra:test [none]
+[debug] [2026-12-01T03:34:55.038Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra:test [omitted]
+[debug] [2026-12-01T03:34:56.411Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra:test 200
+[debug] [2026-12-01T03:34:56.412Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra:test {}
+[info] ✔  cloud.firestore: rules file firestore.rules compiled successfully 
+[debug] [2026-12-01T03:34:56.413Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:56.413Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:56.414Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra [none]
+[debug] [2026-12-01T03:34:57.503Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra 200
+[debug] [2026-12-01T03:34:57.504Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra {"name":"projects/harpa-palavra/sites/harpa-palavra","defaultUrl":"https://harpa-palavra.web.app","type":"DEFAULT_SITE"}
+[debug] [2026-12-01T03:34:57.507Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:57.507Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:57.508Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions [none]
+[debug] [2026-12-01T03:34:57.508Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-01T03:34:58.015Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions 200
+[debug] [2026-12-01T03:34:58.015Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions {"name":"projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-12-01T03:34:58.017Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:58.017Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:58.018Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases pageSize=10&pageToken=
+[debug] [2026-12-01T03:34:59.079Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases 200
+[debug] [2026-12-01T03:34:59.080Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases {"releases":[{"name":"projects/harpa-palavra/releases/cloud.firestore","rulesetName":"projects/harpa-palavra/rulesets/b595d574-4c39-43b9-970f-8287fb1bd26b","createTime":"2026-11-09T23:41:33.328686Z","updateTime":"2026-11-16T14:41:25.386921Z"}]}
+[debug] [2026-12-01T03:34:59.080Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:59.080Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:34:59.080Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets/b595d574-4c39-43b9-970f-8287fb1bd26b [none]
+[debug] [2026-12-01T03:35:00.177Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets/b595d574-4c39-43b9-970f-8287fb1bd26b 200
+[debug] [2026-12-01T03:35:00.177Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets/b595d574-4c39-43b9-970f-8287fb1bd26b [omitted]
+[info] i  firestore: uploading rules firestore.rules... 
+[debug] [2026-12-01T03:35:00.179Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:00.179Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:00.179Z] >>> [apiv2][query] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets [none]
+[debug] [2026-12-01T03:35:00.179Z] >>> [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets [omitted]
+[debug] [2026-12-01T03:35:01.657Z] <<< [apiv2][status] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets 200
+[debug] [2026-12-01T03:35:01.657Z] <<< [apiv2][body] POST https://firebaserules.googleapis.com/v1/projects/harpa-palavra/rulesets {"name":"projects/harpa-palavra/rulesets/3ea1d2aa-b6b5-41dc-885d-25f56832c84c","source":{"files":[{"content":"rules_version = '2';\nservice cloud.firestore {\n  match /databases/{database}/documents {\n    function signedIn() { return request.auth != null; }\n    function admin() { return signedIn() && (request.auth.token.email == 'jusanmagno@gmail.com' || request.auth.token.admin == true); }\n    match /hymns/{hymn} { allow read: if true; allow write: if admin(); }\n    match /hymnEditions/{edition} { allow read: if true; allow write: if admin(); }\n    match /bibleTranslations/{translation} { allow read: if true; allow write: if admin(); }\n    match /bibleBooks/{book} { allow read: if true; allow write: if admin(); }\n    match /bibleVerses/{verse} { allow read: if true; allow write: if admin(); }\n    match /contentSources/{source} { allow read: if true; allow write: if admin(); }\n    match /religiousCollections/{collection} { allow read: if true; allow write: if admin(); }\n    match /importJobs/{job} { allow read, write: if admin(); }\n    match /applicationLogs/{log} { allow create: if signedIn(); allow read: if admin(); allow update, delete: if false; }\n    match /pushNotifications/{notification} { allow read, write: if admin(); }\n    match /dailyMessages/{message} { allow read: if true; allow write: if admin(); }\n    match /bibleStudyPlans/{plan} {\n      allow read: if true;\n      allow write: if admin();\n      match /stages/{stage} { allow read: if true; allow write: if admin(); }\n      match /lessons/{lesson} { allow read: if true; allow write: if admin(); }\n    }\n    match /churchSettings/{setting} { allow read: if true; allow write: if admin(); }\n    match /discipleshipEnrollments/{enrollment} {\n      allow create: if signedIn() && request.auth.uid == enrollment && request.resource.data.userId == request.auth.uid && request.resource.data.status == 'PENDING';\n      allow read: if signedIn() && (request.auth.uid == enrollment || admin());\n      allow update: if admin() || (signedIn() && request.auth.uid == enrollment && request.resource.data.userId == request.auth.uid && request.resource.data.status == resource.data.status && request.resource.data.approvedAt == resource.data.approvedAt && request.resource.data.approvedBy == resource.data.approvedBy && request.resource.data.adminNote == resource.data.adminNote);\n      allow delete: if false;\n    }\n    match /users/{userId} {\n      allow read: if (signedIn() && request.auth.uid == userId) || admin();\n      allow create, update: if signedIn() && request.auth.uid == userId;\n      allow delete: if false;\n      match /favorites/{favorite} { allow read, write: if signedIn() && request.auth.uid == userId; }\n      match /playlists/{playlist} { allow read, write: if signedIn() && request.auth.uid == userId; }\n      match /readingProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }\n      match /studyProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }\n      match /studyNotes/{note} { allow read, write: if signedIn() && request.auth.uid == userId; }\n      match /pushSubscriptions/{subscription} { allow create, update, delete: if signedIn() && request.auth.uid == userId; allow read: if admin(); }\n    }\n  }\n}\n","name":"firestore.rules"}]},"createTime":"2026-12-01T03:35:01.458895Z","metadata":{"services":["cloud.firestore"]}}
+[debug] [2026-12-01T03:35:01.658Z] [rules] created ruleset projects/harpa-palavra/rulesets/3ea1d2aa-b6b5-41dc-885d-25f56832c84c
+[info] i  hosting[harpa-palavra]: beginning deploy... 
+[info] i  hosting[harpa-palavra]: found 73 files in out 
+[debug] [2026-12-01T03:35:01.686Z] [hosting] uploading with 200 concurrency
+[debug] [2026-12-01T03:35:01.826Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:01.826Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:01.827Z] [hosting] hash cache [b3V0] stored for 73 files
+[debug] [2026-12-01T03:35:01.828Z] [hosting][hash queue][FINAL] {"max":136,"min":11,"avg":19.986301369863014,"active":0,"complete":73,"success":73,"errored":0,"retried":0,"total":73,"elapsed":141}
+[debug] [2026-12-01T03:35:01.828Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f:populateFiles [none]
+[debug] [2026-12-01T03:35:01.828Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f:populateFiles {"files":{"/manifest.webmanifest":"f90b0e0d9a9c61cd6aeb46f53dd62e83c00c583fcb71518ab0ff93993bb9f4c9","/sw.js":"7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152","/sw-version.js":"66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55","/instalar.txt":"19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7","/hinos.txt":"e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06","/firebase-config.js":"385f599352723e22e8e6929716690e24e47459f3deb716b4682211506d383308","/instalar.html":"6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870","/index.txt":"e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695","/index.html":"1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb","/estudo.txt":"995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4","/entrar.txt":"41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa","/hinos.html":"824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95","/discipulado.txt":"b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f","/estudo.html":"ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b","/biblia.txt":"cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91","/admin.txt":"8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a","/entrar.html":"0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0","/anotacoes.txt":"65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0","/discipulado.html":"a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a","/import-examples/biblia-livre-traducao.json":"8e297e5d7ce00e153ced3fd3fa64c5adb53681555ae1a78a73813adecfeb0c7a","/anotacoes.html":"2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a","/import-examples/biblia-livre-3-versiculos.json":"45757efcccdeec58af4f2aec1b0f7955d10168fe4fed0c1c4f5665969d455dd8","/biblia.html":"d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca","/admin.html":"fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449","/404.html":"76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56","/admin/discipulado.txt":"22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920","/admin/notificacoes.txt":"d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9","/_next/static/media/layers-2x.9859cd12.png":"2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f","/admin/notificacoes.html":"da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3","/_next/static/media/layers.ef6db872.png":"936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970","/_next/static/e5n2XBnMb7d67ulNeRz7Z/_ssgManifest.js":"02dbc1aeab6ef0a6ff2ff9a1643158cf9bb38929945eaa343a3627dee9ba6778","/_next/static/media/marker-icon.d577052a.png":"abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b","/admin/discipulado.html":"597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876","/_next/static/e5n2XBnMb7d67ulNeRz7Z/_buildManifest.js":"80fd8242f84344340c9f62b4609b59c167dc1882a2dc9682c1b78840c6ce1f42","/_next/static/chunks/main-app-e95fe1c6ffe61cf9.js":"8706e0b26b2ab46743a28720d3c433057a80ba34662502119ad8cb11173f4633","/_next/static/chunks/webpack-4e3f61fc991eea3c.js":"5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada","/_next/static/css/8422e30172c55b8d.css":"3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0","/_next/static/chunks/931.04c5f556ca710c7c.js":"e33d78fed27daebd78802965e115d5a44861e35e400b85de5b8df64d43653c60","/_next/static/chunks/bc98253f.44cacffe043e4df8.js":"c1eb05d75565340b644108fde124b8f973a676620f0130ad026b449e3e945094","/_next/static/chunks/ae6eea6a-b330044b43b19031.js":"f5c33f72177a4075e7b1eae4e7fb596b12c3dcd175f31029204e6fc35b8aa406","/_next/static/chunks/285-836aa2b7446517f2.js":"ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca","/_next/static/chunks/main-2ee3df819357997f.js":"b6897e22714a28a4f0e91b9bdcdf1bdd93ab929e9f656293c627a2bccea9add7","/_next/static/chunks/polyfills-42372ed130431b0a.js":"67dee1c02c6a6700d63b5c1898cf2df618101a68a395db469192763d24925a23","/_next/static/chunks/2f0b94e8-27f56597b587d651.js":"157888397d623597517b099a6899c2e5a326eac074795ebb27c3a3000f7904eb","/_next/static/chunks/241-47a6506efec7a3b6.js":"8bb4bd3d1145624d2035b4bb33e48c2ab24970a8c993cdfe73f53c42cb85748a","/_next/static/chunks/pages/_error-cb2a52f75f2162e2.js":"c795dab089f7754c12ef30c4bff9a93b1610fdd84f6611b30c2427c4310fc597","/_next/static/chunks/pages/_app-7d307437aca18ad4.js":"69019bfa0c93292c3ebabbec29f7f157eebbecc2fec618d51b28c093afd0a098","/_next/static/chunks/app/page-2ff3fc7b7c61f3cc.js":"3498bd4d372f62ee116a15eae4242a476d8bad7c114b78848ab0a882f1211dd9","/_next/static/chunks/app/instalar/page-3d08c447a4cbc82f.js":"67bf323441f674f73443c05ecf6def58192de4c679dc8d6323b9c80d48b6c820","/_next/static/chunks/app/layout-94dba957205f5e7b.js":"b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703","/_next/static/chunks/app/hinos/page-78b7da71739a3803.js":"384db0fba3629e2d8e31f3b23b0da4da5f6ee47417d60cc036775e3d344e77c1","/_next/static/chunks/app/estudo/page-713afe90bce54e31.js":"ab55ea310f07b4abf7dcdc20601f2de388ba251284e22083493cfa908e494507","/_next/static/chunks/app/discipulado/page-15f14263d89f506f.js":"3b4a7b298a954e196aeb6ef0231fa0beb22b41a55c7297815d8e3bd0c2b8f290","/_next/static/chunks/app/anotacoes/page-d830f3ee4382850f.js":"a88fba64938ed8c0aaf72f167e62e2469257a7ab6b9d630f1ba0fef6a0cd4b9d","/_next/static/chunks/app/entrar/page-88f46887797547af.js":"10cbbb3adc3a02ffca1a351dac0433b1152be08001af3580ac67d2042f39896b","/_next/static/chunks/app/biblia/page-65c585dbb3dd5c6f.js":"b9573e09d015db57f62c445f12a2bce6b98284ab293fb335715b414b1644dba7","/_next/static/chunks/app/_not-found/page-079ff5abf16b04fa.js":"c018af6f86e043d2e95c120619cd0406bef95d5aa4481a669084939aff89db1f","/_next/static/chunks/app/admin/notificacoes/page-419e6106d95c6356.js":"fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef","/_next/static/chunks/app/admin/discipulado/page-d3416a7c09692010.js":"03edcd9f72dd648e04d7dac8cb6e4a462470ae3728eb5329a8433e018330d252","/_next/static/chunks/app/admin/page-ec5bf25027213726.js":"7d80e5b5635f40c3a519074454e7baae1d2f654459b3511c727a4d0ed6a6f904","/_next/static/chunks/d0deef33.cac6acee3fffe7af.js":"a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad","/_next/static/chunks/199.c841426aad5a5fba.js":"4c15495deea7b6d358d40427387f97f2ca8431274cfd5ebaba5f5326af9db80a","/_next/static/chunks/222-1d40aa0cb73e9e6c.js":"9cb70287a68ded9c45e30239eed57d891f0f5051695886b0953ed099d99cd903","/_next/static/chunks/framework-28b60818f5cffd83.js":"eb58630e55e9311dbb6bad11d8a5cd264d160b16ffe2265cc1c178956f696fc4","/_next/static/chunks/ad2866b8.3a53275943d3b1db.js":"f56ce7af33c7425a4a6c2c7576df4fd137939db2658157feee59fc71ff9774c4","/_next/static/chunks/255-15b9cc804e0d9c7d.js":"a4a8397a645592256c07ff75f2cc0d2eca9b606a834ad2566b2b94e5d3638e06","/_next/static/chunks/4bd1b696-c023c6e3521b1417.js":"df36eebef505f2540041fc65bb8d4c6f3e55585b44a95eb2d17257e51437b2ff","/_next/static/chunks/bc9e92e6-1d376c55511f8166.js":"896a14abe832ad2b9f88df1571ef09669ad1ab6d42c37e0fa2790a806eff2fd6","/_next/static/chunks/164f4fb6-ada71b741e979659.js":"77ac424b1d8b595d6dcc6805bd224e2af1f1ee2e307781d51db1109136a90379","/images/install/ios-pwa-install.png":"ef72066e888602ec2bd0fe3c8d6fd63aada1110363df10f4893fe62239097c1a","/images/harpa-palavra-app-icon.png":"0cad76e940bee1a685515275eee6fae5f4f6463bd856c02fe24866ee08052fde","/images/install/android-pwa-install.png":"378df1680520dafc79db05f4329d58fb6405c46ca9182274d30a4be46ce84910","/images/biblia-livre-cover.png":"edee993ff6cab89434cb476c8f93fcd6d7ed0255893a22918262073e375e5a33"}}
+[debug] [2026-12-01T03:35:02.225Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f:populateFiles 200
+[debug] [2026-12-01T03:35:02.225Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f:populateFiles {"uploadRequiredHashes":["2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a","597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876","a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a","5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada","e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06","66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55","b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f","2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f","41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa","19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7","ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca","6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870","7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152","cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91","936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970","8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a","76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56","b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703","3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0","995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4","fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449","d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca","22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920","65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0","fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef","0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0","a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad","da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3","824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95","d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9","abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b","1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb","e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695","ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files"}
+[debug] [2026-12-01T03:35:02.227Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.227Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.227Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.227Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.228Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.228Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.228Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.228Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.229Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.229Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.229Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.229Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.230Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.230Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.230Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.231Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.232Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.232Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.232Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.232Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.233Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.234Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.234Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.235Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.236Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.237Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.238Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.239Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.239Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.239Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.239Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.239Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.240Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.240Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.240Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:02.240Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a [none]
+[debug] [2026-12-01T03:35:02.240Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a [stream]
+[debug] [2026-12-01T03:35:02.242Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876 [none]
+[debug] [2026-12-01T03:35:02.242Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876 [stream]
+[debug] [2026-12-01T03:35:02.244Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a [none]
+[debug] [2026-12-01T03:35:02.244Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a [stream]
+[debug] [2026-12-01T03:35:02.245Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada [none]
+[debug] [2026-12-01T03:35:02.245Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada [stream]
+[debug] [2026-12-01T03:35:02.245Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06 [none]
+[debug] [2026-12-01T03:35:02.245Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06 [stream]
+[debug] [2026-12-01T03:35:02.247Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55 [none]
+[debug] [2026-12-01T03:35:02.247Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55 [stream]
+[debug] [2026-12-01T03:35:02.248Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f [none]
+[debug] [2026-12-01T03:35:02.248Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f [stream]
+[debug] [2026-12-01T03:35:02.249Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f [none]
+[debug] [2026-12-01T03:35:02.249Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f [stream]
+[debug] [2026-12-01T03:35:02.251Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa [none]
+[debug] [2026-12-01T03:35:02.251Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa [stream]
+[debug] [2026-12-01T03:35:02.251Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7 [none]
+[debug] [2026-12-01T03:35:02.252Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7 [stream]
+[debug] [2026-12-01T03:35:02.252Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca [none]
+[debug] [2026-12-01T03:35:02.252Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca [stream]
+[debug] [2026-12-01T03:35:02.253Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870 [none]
+[debug] [2026-12-01T03:35:02.253Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870 [stream]
+[debug] [2026-12-01T03:35:02.254Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152 [none]
+[debug] [2026-12-01T03:35:02.254Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152 [stream]
+[debug] [2026-12-01T03:35:02.254Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91 [none]
+[debug] [2026-12-01T03:35:02.254Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91 [stream]
+[debug] [2026-12-01T03:35:02.255Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970 [none]
+[debug] [2026-12-01T03:35:02.255Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970 [stream]
+[debug] [2026-12-01T03:35:02.255Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a [none]
+[debug] [2026-12-01T03:35:02.255Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a [stream]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56 [none]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56 [stream]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703 [none]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703 [stream]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0 [none]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0 [stream]
+[debug] [2026-12-01T03:35:02.256Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4 [none]
+[debug] [2026-12-01T03:35:02.257Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4 [stream]
+[debug] [2026-12-01T03:35:02.257Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449 [none]
+[debug] [2026-12-01T03:35:02.257Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449 [stream]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca [none]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca [stream]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920 [none]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920 [stream]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0 [none]
+[debug] [2026-12-01T03:35:02.258Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0 [stream]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef [none]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef [stream]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0 [none]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0 [stream]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad [none]
+[debug] [2026-12-01T03:35:02.259Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad [stream]
+[debug] [2026-12-01T03:35:02.260Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3 [none]
+[debug] [2026-12-01T03:35:02.260Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3 [stream]
+[debug] [2026-12-01T03:35:02.261Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95 [none]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95 [stream]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9 [none]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9 [stream]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b [none]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b [stream]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb [none]
+[debug] [2026-12-01T03:35:02.262Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb [stream]
+[debug] [2026-12-01T03:35:02.263Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695 [none]
+[debug] [2026-12-01T03:35:02.263Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695 [stream]
+[debug] [2026-12-01T03:35:02.263Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b [none]
+[debug] [2026-12-01T03:35:02.263Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b [stream]
+[debug] [2026-12-01T03:35:02.272Z] [hosting][populate queue][FINAL] {"max":414,"min":414,"avg":414,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":446}
+[debug] [2026-12-01T03:35:02.273Z] [hosting] uploads queued: 34
+[debug] [2026-12-01T03:35:03.419Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f 200
+[debug] [2026-12-01T03:35:03.419Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2375c6a391f52637357b5a47e32a68f1487c9d1093a432e75b2c90b3d4e92e3f [stream]
+[debug] [2026-12-01T03:35:03.420Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970 200
+[debug] [2026-12-01T03:35:03.420Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/936eb9d3b0358fcf2574e08cdb851ba88993f01079d60f78249124da2c345970 [stream]
+[debug] [2026-12-01T03:35:03.429Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b 200
+[debug] [2026-12-01T03:35:03.429Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/abf202b4320f8ad8f49b4539646ca5229f5d22c7646d5cbe1330608dc9707c0b [stream]
+[debug] [2026-12-01T03:35:03.486Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad 200
+[debug] [2026-12-01T03:35:03.487Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a9d7aad70025f29f62e9423180c5b4be885b4e274e81186d5c093e5807965bad [stream]
+[debug] [2026-12-01T03:35:03.515Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876 200
+[debug] [2026-12-01T03:35:03.516Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/597e60effac2fb2d09e9b68ed195e9652f1dd7a7d24037141686ced8f643c876 [stream]
+[debug] [2026-12-01T03:35:03.543Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca 200
+[debug] [2026-12-01T03:35:03.543Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ea9f93fbbf0d4c455bbf88fb52e00d0ab6463d44093511750924a120063023ca [stream]
+[debug] [2026-12-01T03:35:03.552Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f 200
+[debug] [2026-12-01T03:35:03.552Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b71b10035941c2b59bcad5438081a235a09f2f2fd64220eb2519cac4bbb9413f [stream]
+[debug] [2026-12-01T03:35:03.564Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7 200
+[debug] [2026-12-01T03:35:03.564Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/19cb806dcd0011b2cff2ce31312e9709464a5e3188316037f557e1f2c1420ea7 [stream]
+[debug] [2026-12-01T03:35:03.571Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91 200
+[debug] [2026-12-01T03:35:03.572Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/cd54da73f7ad60594eb9c63c7bee2bea146d07d2ee2a88124493cbcad33aba91 [stream]
+[debug] [2026-12-01T03:35:03.585Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada 200
+[debug] [2026-12-01T03:35:03.585Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/5e5a2ac8b01cbc8846ca263dc04a2caefa3f38f021cfe2bd78dc8ae100a55ada [stream]
+[debug] [2026-12-01T03:35:03.597Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920 200
+[debug] [2026-12-01T03:35:03.597Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/22b62b432fe121d7d8fadd8ca8cf062f0b108cec53b8097cf8d48b001eb09920 [stream]
+[debug] [2026-12-01T03:35:03.609Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb 200
+[debug] [2026-12-01T03:35:03.609Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/1e94450c7ff01433b6dad14ee53552fa8ad87d8343de50e623459e9876bff4fb [stream]
+[debug] [2026-12-01T03:35:03.615Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b 200
+[debug] [2026-12-01T03:35:03.615Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/ffba7e3f904530b5c6fb734fee1f7f321fe6230b41b4703ad8d9441a141fbe4b [stream]
+[debug] [2026-12-01T03:35:03.619Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695 200
+[debug] [2026-12-01T03:35:03.619Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e15294043add37fef70ec9b1fe16582c7f5e23418fbfd04a14b2b6c6944a5695 [stream]
+[debug] [2026-12-01T03:35:03.630Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa 200
+[debug] [2026-12-01T03:35:03.630Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/41b6c01ed5dffb5bcea340351efb5126de9e017403fb1825950e6f3e3f4b0afa [stream]
+[debug] [2026-12-01T03:35:03.632Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0 200
+[debug] [2026-12-01T03:35:03.632Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/65a79c0de1091098e81caf87a1d6e3b8b4472906edb2d60a332ddfaa3c0e16e0 [stream]
+[debug] [2026-12-01T03:35:03.638Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4 200
+[debug] [2026-12-01T03:35:03.638Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/995265a33dd3970d1a774e7d55ff01887c15981e532844c9e95e641db8f900e4 [stream]
+[debug] [2026-12-01T03:35:03.644Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55 200
+[debug] [2026-12-01T03:35:03.645Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/66f5057f44f3fd2d738c4ecee7c581ba756002e2df9dd07bcae273b07d9c4f55 [stream]
+[debug] [2026-12-01T03:35:03.649Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152 200
+[debug] [2026-12-01T03:35:03.649Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/7f453b79432acb5fee35e27a0fdf47dddc33d1ce8ca7ca660d32d8cb77dc7152 [stream]
+[info] i  hosting: uploading new files [19/34] (55%) 
+[debug] [2026-12-01T03:35:03.745Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a 200
+[debug] [2026-12-01T03:35:03.746Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/2faecea2fe13680dddbbaaafdcea84ab027ae13669d22ec718e36aca59930f4a [stream]
+[debug] [2026-12-01T03:35:03.746Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a 200
+[debug] [2026-12-01T03:35:03.746Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/a84bd2055204ce93ce1be63143fd08d3047b68f8bf50299ba4add89d64029f2a [stream]
+[debug] [2026-12-01T03:35:03.747Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06 200
+[debug] [2026-12-01T03:35:03.747Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/e4c1176dab4945654236200085e6d2215903883f8f2d7205a29f46ecc07eaf06 [stream]
+[debug] [2026-12-01T03:35:03.748Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef 200
+[debug] [2026-12-01T03:35:03.748Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fae3226abdbf9b7f5780263fec16ed350605a85c2fdb41ad1a6015565117afef [stream]
+[debug] [2026-12-01T03:35:03.749Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56 200
+[debug] [2026-12-01T03:35:03.749Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/76e25666a1d63b7955298b9602ec64f7f9a29876575f6b5e6c2069e7bdaf2f56 [stream]
+[debug] [2026-12-01T03:35:03.749Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449 200
+[debug] [2026-12-01T03:35:03.750Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/fbc3199d70b0916f44748586d3048ad700e84007a03ad1551eb7c5a14f67e449 [stream]
+[debug] [2026-12-01T03:35:03.750Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0 200
+[debug] [2026-12-01T03:35:03.750Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/0e49cf78e731c0e25a8292687aa02b767a78e8b956b245de6bf21c4cf4f8a7e0 [stream]
+[debug] [2026-12-01T03:35:03.752Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a 200
+[debug] [2026-12-01T03:35:03.753Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/8d3b43d3b32a758bb9427ff725ba87cf23ad50b08401f2224e1724f0d5921f6a [stream]
+[debug] [2026-12-01T03:35:03.761Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9 200
+[debug] [2026-12-01T03:35:03.761Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7518a403771dddfb15f144d7feb85b589ff462ba87ddf047a7dfbfc1ee4b7c9 [stream]
+[debug] [2026-12-01T03:35:03.768Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca 200
+[debug] [2026-12-01T03:35:03.768Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/d7fd3c320d1c925599875f7bf914f9164376e44d14146f99cefb05514aa644ca [stream]
+[debug] [2026-12-01T03:35:03.779Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0 200
+[debug] [2026-12-01T03:35:03.779Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/3013419eedc3172d5141c09a33d37b857f943fd4e3d14c172f6d9f08a6a4bbe0 [stream]
+[debug] [2026-12-01T03:35:03.823Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3 200
+[debug] [2026-12-01T03:35:03.823Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/da803b67130e2e396d1a2133d3894305174b2293beb27fbe8786d8cd6cd293f3 [stream]
+[debug] [2026-12-01T03:35:03.838Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703 200
+[debug] [2026-12-01T03:35:03.838Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/b88d53deb917d1ecb201972cdc0a7b3f8e19cdd164e254e0eab3fd2e1d061703 [stream]
+[debug] [2026-12-01T03:35:03.943Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870 200
+[debug] [2026-12-01T03:35:03.944Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/6bb4ffa5fc4e425959ad9ba06011211e268e030152818d1ea55af5d2715b3870 [stream]
+[debug] [2026-12-01T03:35:03.945Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95 200
+[debug] [2026-12-01T03:35:03.945Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/harpa-palavra/versions/d5b54ed3b916810f/files/824eb02f8835c1ccdafed58b8e5e2b04eb1a8275aad28185e77a65c6f0012b95 [stream]
+[debug] [2026-12-01T03:35:03.946Z] [hosting][upload queue][FINAL] {"max":1713,"min":1187,"avg":1430.1764705882354,"active":0,"complete":34,"success":34,"errored":0,"retried":0,"total":34,"elapsed":1720}
+[info] i  hosting: upload complete 
+[info] ✔  hosting[harpa-palavra]: file upload complete 
+[debug] [2026-12-01T03:35:03.946Z] [hosting] deploy completed after 2284ms
+[debug] [2026-12-01T03:35:03.947Z] [rules] releasing cloud.firestore with ruleset projects/harpa-palavra/rulesets/3ea1d2aa-b6b5-41dc-885d-25f56832c84c
+[debug] [2026-12-01T03:35:03.948Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:03.948Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:03.948Z] >>> [apiv2][query] PATCH https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases/cloud.firestore [none]
+[debug] [2026-12-01T03:35:03.948Z] >>> [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases/cloud.firestore {"release":{"name":"projects/harpa-palavra/releases/cloud.firestore","rulesetName":"projects/harpa-palavra/rulesets/3ea1d2aa-b6b5-41dc-885d-25f56832c84c"}}
+[debug] [2026-12-01T03:35:05.353Z] <<< [apiv2][status] PATCH https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases/cloud.firestore 200
+[debug] [2026-12-01T03:35:05.353Z] <<< [apiv2][body] PATCH https://firebaserules.googleapis.com/v1/projects/harpa-palavra/releases/cloud.firestore {"name":"projects/harpa-palavra/releases/cloud.firestore","rulesetName":"projects/harpa-palavra/rulesets/3ea1d2aa-b6b5-41dc-885d-25f56832c84c","createTime":"2026-11-09T23:41:33.328686Z","updateTime":"2026-12-01T03:35:05.188840Z"}
+[debug] [2026-12-01T03:35:05.354Z] [rules] updated release projects/harpa-palavra/releases/cloud.firestore
+[info] ✔  firestore: released rules firestore.rules to cloud.firestore 
+[debug] [2026-12-01T03:35:05.354Z] [
+  {
+    "config": {
+      "public": "out",
+      "cleanUrls": true,
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            {
+              "key": "Cache-Control",
+              "value": "no-cache, no-store, must-revalidate"
+            }
+          ]
+        }
+      ],
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "site": "harpa-palavra"
+    },
+    "version": "projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f"
+  }
+]
+[info] i  hosting[harpa-palavra]: finalizing version... 
+[debug] [2026-12-01T03:35:05.357Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:05.357Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:05.357Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f updateMask=status%2Cconfig
+[debug] [2026-12-01T03:35:05.357Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}],"headers":[{"glob":"**","headers":{"Cache-Control":"no-cache, no-store, must-revalidate"}}],"cleanUrls":true}}
+[debug] [2026-12-01T03:35:05.850Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f 200
+[debug] [2026-12-01T03:35:05.850Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f {"name":"projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:34:57.683864Z","createUser":{"email":"jusanmagno@gmail.com"},"finalizeTime":"2026-12-01T03:35:05.744648Z","finalizeUser":{"email":"jusanmagno@gmail.com"}}
+[debug] [2026-12-01T03:35:05.851Z] [hosting] finalized version for harpa-palavra:[object Object]
+[info] ✔  hosting[harpa-palavra]: version finalized 
+[info] i  hosting[harpa-palavra]: releasing new version... 
+[debug] [2026-12-01T03:35:05.851Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:05.851Z] Checked if tokens are valid: true, expires at: 1796099200299
+[debug] [2026-12-01T03:35:05.851Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases versionName=projects%2Fharpa-palavra%2Fsites%2Fharpa-palavra%2Fversions%2Fd5b54ed3b916810f
+[debug] [2026-12-01T03:35:05.852Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases {}
+[debug] [2026-12-01T03:35:06.404Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases 200
+[debug] [2026-12-01T03:35:06.404Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/harpa-palavra/sites/harpa-palavra/channels/live/releases {"name":"projects/harpa-palavra/sites/harpa-palavra/channels/live/releases/1796096105544000","version":{"name":"projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:34:57.683864Z","createUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"},"finalizeTime":"2026-12-01T03:35:05.744648Z","finalizeUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}},"type":"DEPLOY","releaseTime":"2026-12-01T03:35:05.544Z","releaseUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}}
+[debug] [2026-12-01T03:35:06.404Z] [hosting] release: {"name":"projects/harpa-palavra/sites/harpa-palavra/channels/live/releases/1796096105544000","version":{"name":"projects/harpa-palavra/sites/harpa-palavra/versions/d5b54ed3b916810f","status":"FINALIZED","config":{"headers":[{"headers":{"Cache-Control":"no-cache, no-store, must-revalidate"},"glob":"**"}],"rewrites":[{"glob":"**","path":"/index.html"}],"cleanUrls":true},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-12-01T03:34:57.683864Z","createUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"},"finalizeTime":"2026-12-01T03:35:05.744648Z","finalizeUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}},"type":"DEPLOY","releaseTime":"2026-12-01T03:35:05.544Z","releaseUser":{"email":"jusanmagno@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocJ4SWt2SZSwwklE6uJXgvcB6OGfP4JjEnKYIWTwjb8bQuODzMVJxg"}}
+[info] ✔  hosting[harpa-palavra]: release complete 
+[info] 
+[info] ✔  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/harpa-palavra/overview
+[info] Hosting URL: https://harpa-palavra.web.app

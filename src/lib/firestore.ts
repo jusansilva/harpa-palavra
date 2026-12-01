@@ -1,4 +1,4 @@
-import { addDoc, collection, doc, getDoc, getDocs, getDocsFromCache, orderBy, query, setDoc, where, writeBatch } from "firebase/firestore";
+import { addDoc, collection, collectionGroup, doc, getDoc, getDocs, getDocsFromCache, orderBy, query, setDoc, where, writeBatch } from "firebase/firestore";
 import { getDb } from "./firebase";
 import { studyLessons,studyPlan,studyStages } from "./study-plan";
 export type Hymn={id:string;number:number;title:string;author?:string;license:string;sourceId:string;key?:string;chordDataJson?:string};
@@ -43,7 +43,10 @@ export async function upsertUserProfile(user:{uid:string;email:string|null;displ
 export async function logApplicationEvent(user:{uid:string;email:string|null},action:string){return addDoc(collection(getDb(),"applicationLogs"),{uid:user.uid,email:user.email,action,createdAt:new Date().toISOString()});}
 export type PushReference={translationId?:string;bookPosition:number;chapter:number;verse:number};
 export type PushNotification={id:string;title:string;body:string;reference?:PushReference;createdAt:string;status?:string};
-export async function savePushSubscription(uid:string,token:string){return setDoc(doc(getDb(),"users",uid,"pushSubscriptions",token),{token,updatedAt:new Date().toISOString()},{merge:true});}
+export type DeviceLocation={latitude:number;longitude:number;accuracy:number;updatedAt:string};
+export type PushSubscription={id:string;userId:string;updatedAt?:string;device?:string;location?:DeviceLocation};
+export async function savePushSubscription(uid:string,token:string,details?:{device?:string;location?:DeviceLocation}){return setDoc(doc(getDb(),"users",uid,"pushSubscriptions",token),{token,updatedAt:new Date().toISOString(),...(details?.device?{device:details.device}:{}),...(details?.location?{location:details.location}:{})},{merge:true});}
+export async function listPushSubscriptions(){const snapshot=await getDocs(collectionGroup(getDb(),"pushSubscriptions"));return snapshot.docs.map(item=>({id:item.id,userId:item.ref.parent.parent?.id||"",...item.data()}) as PushSubscription);}
 export async function createPushNotification(notification:Omit<PushNotification,"id"|"createdAt"|"status">){const {reference,...message}=notification;return addDoc(collection(getDb(),"pushNotifications"),{...message,...(reference?{reference}:{}),createdAt:new Date().toISOString(),status:"pending"});}
 export async function listPushNotifications(){const snapshot=await getDocs(query(collection(getDb(),"pushNotifications"),orderBy("createdAt","desc")));return snapshot.docs.map(item=>({id:item.id,...item.data()}) as PushNotification);}
 const dailyThemes=["Confie no cuidado de Deus hoje.","Caminhe com coragem, um passo de cada vez.","A esperança renasce quando entregamos o dia ao Senhor.","Escolha a paz mesmo em meio às pressas.","A sabedoria começa ao ouvir a voz de Deus.","Permaneça firme: Deus está trabalhando no invisível.","A gratidão transforma o que já está em suas mãos.","Não carregue sozinho o que pode colocar em oração.","A misericórdia de Deus é nova nesta manhã.","Faça o bem com simplicidade e amor.","Deus dá direção a quem busca o seu caminho.","Sua fé pode ser pequena, mas o Senhor é grande."];

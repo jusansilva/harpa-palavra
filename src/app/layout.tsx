@@ -1,4 +1,5 @@
 import "./styles.css";
+import "leaflet/dist/leaflet.css";
 import type { Metadata } from "next";
 import AccountNav from "./account-nav";
 import PwaRegister from "./pwa-register";
