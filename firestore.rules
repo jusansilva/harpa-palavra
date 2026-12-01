@@ -9,8 +9,24 @@ service cloud.firestore {
     match /bibleBooks/{book} { allow read: if true; allow write: if admin(); }
     match /bibleVerses/{verse} { allow read: if true; allow write: if admin(); }
     match /contentSources/{source} { allow read: if true; allow write: if admin(); }
+    match /religiousCollections/{collection} { allow read: if true; allow write: if admin(); }
     match /importJobs/{job} { allow read, write: if admin(); }
     match /applicationLogs/{log} { allow create: if signedIn(); allow read: if admin(); allow update, delete: if false; }
+    match /pushNotifications/{notification} { allow read, write: if admin(); }
+    match /dailyMessages/{message} { allow read: if true; allow write: if admin(); }
+    match /bibleStudyPlans/{plan} {
+      allow read: if true;
+      allow write: if admin();
+      match /stages/{stage} { allow read: if true; allow write: if admin(); }
+      match /lessons/{lesson} { allow read: if true; allow write: if admin(); }
+    }
+    match /churchSettings/{setting} { allow read: if true; allow write: if admin(); }
+    match /discipleshipEnrollments/{enrollment} {
+      allow create: if signedIn() && request.auth.uid == enrollment && request.resource.data.userId == request.auth.uid && request.resource.data.status == 'PENDING';
+      allow read: if signedIn() && (request.auth.uid == enrollment || admin());
+      allow update: if admin() || (signedIn() && request.auth.uid == enrollment && request.resource.data.userId == request.auth.uid && request.resource.data.status == resource.data.status && request.resource.data.approvedAt == resource.data.approvedAt && request.resource.data.approvedBy == resource.data.approvedBy && request.resource.data.adminNote == resource.data.adminNote);
+      allow delete: if false;
+    }
     match /users/{userId} {
       allow read: if (signedIn() && request.auth.uid == userId) || admin();
       allow create, update: if signedIn() && request.auth.uid == userId;
@@ -20,6 +36,7 @@ service cloud.firestore {
       match /readingProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /studyProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /studyNotes/{note} { allow read, write: if signedIn() && request.auth.uid == userId; }
+      match /pushSubscriptions/{subscription} { allow create, update, delete: if signedIn() && request.auth.uid == userId; allow read: if false; }
     }
   }
 }

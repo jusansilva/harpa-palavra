@@ -21,6 +21,15 @@ O Next.js é exclusivamente o frontend estático (`out/`). Firebase fornece Auth
 - `npm run build` gera a exportação estática em `out/`.
 - Para Firebase Hosting: `firebase deploy --only firestore,hosting`. O usuário autenticado `jusanmagno@gmail.com` é o root inicial pelas regras do Firestore. Para outros administradores, use a custom claim `admin: true` atribuída em ambiente seguro.
 
+## Notificações push
+
+1. Em **Firebase Console > Cloud Messaging > Configuração da Web**, gere o par de chaves Web Push e preencha `NEXT_PUBLIC_FIREBASE_VAPID_KEY` antes do build.
+2. Instale as dependências do emissor: `npm --prefix functions install`. As Functions usam Node.js 22.
+3. Faça deploy do emissor e do agendamento: `firebase deploy --only functions,firestore,hosting`. Cloud Functions/Scheduler exige um projeto Firebase no plano Blaze.
+4. No app, cada pessoa autenticada abre o menu da conta e toca em **Ativar notificações**. O token fica privado em seu perfil.
+
+O administrador usa `/admin/notificacoes` para enviar uma mensagem imediata ou criar o calendário anual com 366 mensagens. O agendamento envia a Palavra diária às 08:00 (America/Sao_Paulo). Ao informar posição do livro, capítulo e versículo, o toque abre a Bíblia nessa referência.
+
 ## Segurança e conteúdo
 
 As regras em `firestore.rules` exigem a custom claim `admin` para importar ou editar conteúdo público. Usuários só leem/escrevem seus próprios favoritos, repertórios e progresso. Publique as regras antes de expor o app.
