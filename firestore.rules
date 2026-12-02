@@ -36,6 +36,7 @@ service cloud.firestore {
       match /readingProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /studyProgress/{progress} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /studyNotes/{note} { allow read, write: if signedIn() && request.auth.uid == userId; }
+      match /verseHighlights/{highlight} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /pushSubscriptions/{subscription} { allow create, update, delete: if signedIn() && request.auth.uid == userId; allow read: if admin(); }
     }
   }

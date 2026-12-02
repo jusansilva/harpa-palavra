@@ -21,6 +21,10 @@ export async function toggleHymnFavorite(uid:string,hymnId:string){const ref=doc
 export type StudyNote={id:string;translationId:string;bookPosition:number;bookName:string;chapter:number;verse:number;quote:string;body:string;createdAt:string;updatedAt:string};
 export async function createStudyNote(uid:string,note:Omit<StudyNote,"id"|"createdAt"|"updatedAt">){const now=new Date().toISOString();return addDoc(collection(getDb(),"users",uid,"studyNotes"),{...note,createdAt:now,updatedAt:now});}
 export async function listStudyNotes(uid:string){const snapshot=await getDocs(query(collection(getDb(),"users",uid,"studyNotes"),orderBy("updatedAt","desc")));return snapshot.docs.map(item=>({id:item.id,...item.data()}) as StudyNote);}
+export type VerseHighlight={id:string;translationId:string;bookPosition:number;chapter:number;verse:number;color:string;updatedAt:string};
+export async function listVerseHighlights(uid:string,translationId:string,bookPosition:number,chapter:number){const snapshot=await getDocs(query(collection(getDb(),"users",uid,"verseHighlights"),where("translationId","==",translationId),where("bookPosition","==",bookPosition),where("chapter","==",chapter)));return snapshot.docs.map(item=>({id:item.id,...item.data()}) as VerseHighlight);}
+export async function saveVerseHighlight(uid:string,highlight:Omit<VerseHighlight,"id"|"updatedAt">){const id=`${highlight.translationId}_${highlight.bookPosition}_${highlight.chapter}_${highlight.verse}`;return setDoc(doc(getDb(),"users",uid,"verseHighlights",id),{...highlight,updatedAt:new Date().toISOString()});}
+export async function removeVerseHighlight(uid:string,translationId:string,bookPosition:number,chapter:number,verse:number){return deleteDoc(doc(getDb(),"users",uid,"verseHighlights",`${translationId}_${bookPosition}_${chapter}_${verse}`));}
 export type LessonStatus="NOT_STARTED"|"IN_PROGRESS"|"COMPLETED";
 export type LessonProgress={status:LessonStatus;startedAt?:string;completedAt?:string;completedReadings:number[];answers:Record<string,string>;note:string;updatedAt?:string};
 export type BibleStudyProgress={lessons:Record<string,LessonProgress>;updatedAt?:string};
