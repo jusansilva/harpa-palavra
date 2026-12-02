@@ -1,6 +1,6 @@
 importScripts("/sw-version.js");
 importScripts("/firebase-config.js");
-if(self.__FIREBASE_CONFIG__){importScripts("https://www.gstatic.com/firebasejs/11.8.1/firebase-app-compat.js","https://www.gstatic.com/firebasejs/11.8.1/firebase-messaging-compat.js");firebase.initializeApp(self.__FIREBASE_CONFIG__);firebase.messaging().onBackgroundMessage(payload=>{const link=payload.data?.link||"/";self.registration.showNotification(payload.notification?.title||"Harpa & Palavra",{body:payload.notification?.body,icon:"/images/harpa-palavra-app-icon.png",data:{link}});});}
+if(self.__FIREBASE_CONFIG__){importScripts("https://www.gstatic.com/firebasejs/11.8.1/firebase-app-compat.js","https://www.gstatic.com/firebasejs/11.8.1/firebase-messaging-compat.js");firebase.initializeApp(self.__FIREBASE_CONFIG__);firebase.messaging().onBackgroundMessage(payload=>{const link=payload.data?.link||"/";self.registration.showNotification(payload.data?.title||"Harpa & Palavra",{body:payload.data?.body||"",icon:"/images/harpa-palavra-app-icon.png",data:{link}});});}
 const CACHE=`harpa-palavra-${self.__HARPA_PALAVRA_RELEASE||"development"}`;
 self.addEventListener("install",event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(["/","/biblia","/hinos","/images/harpa-palavra-app-icon.png"])).then(()=>self.skipWaiting())));
 self.addEventListener("activate",event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith("harpa-palavra-")&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
