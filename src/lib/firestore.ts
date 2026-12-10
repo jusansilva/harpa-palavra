@@ -1,7 +1,7 @@
 import { addDoc, collection, deleteDoc, doc, getDoc, getDocs, getDocsFromCache, orderBy, query, setDoc, where, writeBatch } from "firebase/firestore";
 import { getDb } from "./firebase";
 import { studyLessons,studyPlan,studyStages } from "./study-plan";
-export type Hymn={id:string;number:number;title:string;author?:string;license:string;sourceId:string;key?:string;chordDataJson?:string};
+export type Hymn={id:string;number:number;title:string;author?:string;license:string;sourceId:string;lyrics?:string;key?:string;chordPro?:string;chordDataJson?:string};
 export type BibleTranslation={id:string;code:string;name:string;attribution:string;license:string;language?:string};
 export const builtInTranslation:BibleTranslation={id:"builtin-blivre",code:"BLIVRE",name:"Bíblia Livre",license:"CC BY 4.0 BR",attribution:"© Diego Santos, Mario Sérgio e Marco Teles — fevereiro de 2018 · eBible.org"};
 export async function listHymns(){const snap=await getDocs(query(collection(getDb(),"hymns"),orderBy("number")));return snap.docs.map(d=>({id:d.id,...d.data()}) as Hymn);}

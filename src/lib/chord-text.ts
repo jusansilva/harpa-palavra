@@ -1,0 +1,6 @@
+const chordToken=/^[A-G](?:#|b)?(?:maj|min|m|sus|add|dim|aug|°|\+|-)?[0-9]*(?:\/[A-G](?:#|b)?)?$/;
+const chordAt=/(^|\s)([A-G](?:#|b)?(?:maj|min|m|sus|add|dim|aug|°|\+|-)?[0-9]*(?:\/[A-G](?:#|b)?)?)(?=\s|$)/g;
+function isChordLine(line:string){const tokens=line.trim().split(/\s+/).filter(Boolean);return tokens.length>0&&tokens.every(token=>chordToken.test(token));}
+function mergeChordLine(chords:string,lyrics:string){const marks:[number,string][]=[];for(const match of chords.matchAll(chordAt)){const position=(match.index||0)+(match[1]?.length||0);marks.push([position,match[2]]);}let output="",cursor=0;for(const [position,chord] of marks){const target=Math.min(position,lyrics.length);output+=lyrics.slice(cursor,target)+`[${chord}]`;cursor=target;}return output+lyrics.slice(cursor);}
+export function chordTextToChordPro(input:string){const lines=input.replace(/\r/g,"").split("\n"),output:string[]=[];for(let index=0;index<lines.length;index++){const current=lines[index],next=lines[index+1];if(isChordLine(current)&&next!==undefined&&!isChordLine(next)&&next.trim()){output.push(mergeChordLine(current,next));index++;continue;}output.push(current);}return output.join("\n").trim();}
+export function plainLyricsFromChordText(input:string){return chordTextToChordPro(input).replace(/\{[^}]+\}/g,"").replace(/\[[^\]]+\]/g,"").replace(/\n{3,}/g,"\n\n").trim();}

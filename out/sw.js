@@ -1,4 +1,4 @@
-importScripts("/sw-version.js?release=1796916710982");
+importScripts("/sw-version.js?release=1796927218748");
 importScripts("/firebase-config.js");
 if(self.__FIREBASE_CONFIG__){importScripts("https://www.gstatic.com/firebasejs/11.8.1/firebase-app-compat.js","https://www.gstatic.com/firebasejs/11.8.1/firebase-messaging-compat.js");firebase.initializeApp(self.__FIREBASE_CONFIG__);firebase.messaging().onBackgroundMessage(payload=>{const link=payload.data?.link||"/";self.registration.showNotification(payload.data?.title||"Harpa & Palavra",{body:payload.data?.body||"",icon:"/images/harpa-palavra-app-icon.png",data:{link}});});}
 const CACHE=`harpa-palavra-${self.__HARPA_PALAVRA_RELEASE||"development"}`;
