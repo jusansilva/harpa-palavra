@@ -1,0 +1,4 @@
+"use client";
+import { useEffect,useState } from "react";
+import { downloadHymnsOffline,hasHymnsOfflineCopy } from "@/lib/offline";
+export default function HymnsOfflineDownload(){const [status,setStatus]=useState(""),[downloaded,setDownloaded]=useState(false),[downloading,setDownloading]=useState(false);useEffect(()=>setDownloaded(hasHymnsOfflineCopy()),[]);async function download(){setDownloading(true);try{await downloadHymnsOffline(setStatus);setDownloaded(true)}catch{setStatus("Não foi possível baixar a Harpa completa. Verifique a conexão e tente novamente.")}finally{setDownloading(false)}}return <div className="offline">{downloaded?<small role="status">Harpa completa disponível offline neste dispositivo.</small>:<><button disabled={downloading} onClick={download}>{downloading?"Baixando Harpa…":"Baixar Harpa para uso offline"}</button>{status&&<small role="status">{status}</small>}</>}</div>}

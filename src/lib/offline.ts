@@ -1,5 +1,13 @@
-import { collection,getDocs } from "firebase/firestore";
+import { collection,getDocs,query,where } from "firebase/firestore";
 import { getDb } from "./firebase";
-const bibleOfflineKey="harpa-palavra:bible-offline-v1";
-export function hasBibleOfflineCopy(){return typeof window!=="undefined"&&localStorage.getItem(bibleOfflineKey)==="complete";}
-export async function downloadOffline(onProgress:(label:string)=>void){const db=getDb();onProgress("Preparando a Bíblia para leitura offline…");const [translations,books,verses]=await Promise.all([getDocs(collection(db,"bibleTranslations")),getDocs(collection(db,"bibleBooks")),getDocs(collection(db,"bibleVerses"))]);if(!verses.size)throw new Error("Nenhum versículo foi indexado ainda.");localStorage.setItem(bibleOfflineKey,"complete");onProgress(`${verses.size.toLocaleString("pt-BR")} versículos, ${books.size} livros e ${translations.size} traduções prontos para uso offline.`);}
+import { listHymns,type BibleTranslation,type Hymn } from "./firestore";
+const bibleOfflineKey=(translationId:string)=>`harpa-palavra:bible-offline:${translationId}`;
+const hymnsOfflineKey="harpa-palavra:hymns-offline-v1";
+const hymnLyricsCache="harpa-palavra-hymn-lyrics-v1";
+const slug=(title:string)=>title.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function hymnLyricsUrl(hymn:Hymn){const project=process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID;if(!project)throw new Error("Projeto Firebase não configurado.");return `https://us-central1-${project}.cloudfunctions.net/resolveHymnLyrics?number=${hymn.number}&slug=${encodeURIComponent(slug(hymn.title))}`;}
+export function hasBibleOfflineCopy(translationId:string){return typeof window!=="undefined"&&localStorage.getItem(bibleOfflineKey(translationId))==="complete";}
+export function hasHymnsOfflineCopy(){return typeof window!=="undefined"&&localStorage.getItem(hymnsOfflineKey)==="complete";}
+export async function downloadBibleTranslation(translation:BibleTranslation,onProgress:(label:string)=>void){const db=getDb();onProgress(`Baixando ${translation.name}…`);const [books,verses]=await Promise.all([getDocs(query(collection(db,"bibleBooks"),where("translationId","==",translation.id))),getDocs(query(collection(db,"bibleVerses"),where("translationId","==",translation.id)))]);if(!verses.size)throw new Error("Nenhum versículo foi indexado nesta tradução.");localStorage.setItem(bibleOfflineKey(translation.id),"complete");onProgress(`${translation.name}: ${verses.size.toLocaleString("pt-BR")} versículos e ${books.size} livros disponíveis offline.`);}
+export async function downloadHymnsOffline(onProgress:(label:string)=>void){const hymns=await listHymns();if(!hymns.length)throw new Error("Nenhum hino foi importado ainda.");const cache=await caches.open(hymnLyricsCache);for(let index=0;index<hymns.length;index++){const hymn=hymns[index],url=hymnLyricsUrl(hymn);onProgress(`Baixando Harpa… ${index+1}/${hymns.length}`);const response=await fetch(url);if(!response.ok)throw new Error(`Não foi possível baixar o hino ${hymn.number}.`);await cache.put(url,response.clone());}localStorage.setItem(hymnsOfflineKey,"complete");onProgress(`${hymns.length} hinos disponíveis offline.`);}
+export async function cachedHymnLyrics(hymn:Hymn){if(typeof window==="undefined")return null;const response=await caches.match(hymnLyricsUrl(hymn));return response?.ok?response.json() as Promise<{lyrics?:string;source?:string;cifraAvailable?:boolean}>:null;}
