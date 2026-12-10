@@ -50,7 +50,7 @@ export async function saveDiscipleshipAccess(uid:string,access:DiscipleshipAcces
 export async function logApplicationEvent(user:{uid:string;email:string|null},action:string){return addDoc(collection(getDb(),"applicationLogs"),{uid:user.uid,email:user.email,action,createdAt:new Date().toISOString()});}
 export type PushReference={translationId?:string;bookPosition:number;chapter:number;verse:number};
 export type PushTargetArea={latitude:number;longitude:number;radiusKm:number};
-export type PushNotification={id:string;title:string;body:string;reference?:PushReference;targetArea?:PushTargetArea;createdAt:string;status?:string;archived?:boolean};
+export type PushNotification={id:string;title:string;body:string;reference?:PushReference;targetArea?:PushTargetArea;recipientUserIds?:string[];createdAt:string;status?:string;archived?:boolean};
 export type DailyMessage={id:string;title:string;body:string;reference?:PushReference;updatedAt?:string};
 export type DeviceLocation={latitude:number;longitude:number;accuracy:number;updatedAt:string};
 export type PushSubscription={id:string;userId:string;userName?:string;userEmail?:string;updatedAt?:string;device?:string;location?:DeviceLocation};
