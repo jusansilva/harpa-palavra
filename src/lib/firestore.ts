@@ -44,6 +44,9 @@ export async function saveDiscipleshipEnrollment(uid:string,data:Omit<Disciplesh
 export async function listDiscipleshipEnrollments(){const snapshot=await getDocs(query(collection(getDb(),"discipleshipEnrollments"),orderBy("updatedAt","desc")));return snapshot.docs.map(item=>({id:item.id,...item.data()}) as DiscipleshipEnrollment);}
 export async function reviewDiscipleshipEnrollment(id:string,status:Extract<DiscipleshipStatus,"APPROVED"|"REJECTED">,adminUid:string,adminNote=""){return setDoc(doc(getDb(),"discipleshipEnrollments",id),{status,approvedAt:status==="APPROVED"?new Date().toISOString():null,approvedBy:adminUid,adminNote,updatedAt:new Date().toISOString()},{merge:true});}
 export async function upsertUserProfile(user:{uid:string;email:string|null;displayName:string|null;photoURL:string|null}){const now=new Date().toISOString();return setDoc(doc(getDb(),"users",user.uid),{email:user.email,displayName:user.displayName,photoURL:user.photoURL,lastLoginAt:now,updatedAt:now},{merge:true});}
+export type DiscipleshipAccess={enabled:boolean;modules:string[]};
+export async function getDiscipleshipAccess(uid:string){const snapshot=await getDoc(doc(getDb(),"users",uid));return (snapshot.data()?.discipleshipAccess||{enabled:false,modules:[]}) as DiscipleshipAccess;}
+export async function saveDiscipleshipAccess(uid:string,access:DiscipleshipAccess){return setDoc(doc(getDb(),"users",uid),{discipleshipAccess:access,updatedAt:new Date().toISOString()},{merge:true});}
 export async function logApplicationEvent(user:{uid:string;email:string|null},action:string){return addDoc(collection(getDb(),"applicationLogs"),{uid:user.uid,email:user.email,action,createdAt:new Date().toISOString()});}
 export type PushReference={translationId?:string;bookPosition:number;chapter:number;verse:number};
 export type PushTargetArea={latitude:number;longitude:number;radiusKm:number};

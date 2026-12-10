@@ -12,7 +12,12 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "firebase:emulators": "firebase emulators:start"
+    "firebase:emulators": "firebase emulators:start",
+    "deploy": "npm run build && npx firebase deploy --only hosting,functions,firestore:rules,firestore:indexes --project harpa-palavra",
+    "deploy:hosting": "npm run build && npx firebase deploy --only hosting --project harpa-palavra",
+    "deploy:functions": "npx firebase deploy --only functions --project harpa-palavra",
+    "deploy:rules": "npx firebase deploy --only firestore:rules --project harpa-palavra",
+    "deploy:indexes": "npx firebase deploy --only firestore:indexes --project harpa-palavra"
   },
   "dependencies": {
     "@types/leaflet": "^1.9.23",

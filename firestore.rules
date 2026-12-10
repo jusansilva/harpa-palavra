@@ -29,7 +29,8 @@ service cloud.firestore {
     }
     match /users/{userId} {
       allow read: if (signedIn() && request.auth.uid == userId) || admin();
-      allow create, update: if signedIn() && request.auth.uid == userId;
+      allow create: if admin() || (signedIn() && request.auth.uid == userId && !request.resource.data.keys().hasAny(['discipleshipAccess']));
+      allow update: if admin() || (signedIn() && request.auth.uid == userId && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['discipleshipAccess']));
       allow delete: if false;
       match /favorites/{favorite} { allow read, write: if signedIn() && request.auth.uid == userId; }
       match /playlists/{playlist} { allow read, write: if signedIn() && request.auth.uid == userId; }
